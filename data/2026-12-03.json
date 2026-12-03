@@ -1,0 +1,973 @@
+{
+  "date": "2026-12-03",
+  "semiconductor": {
+    "schema_version": 1,
+    "date": "2026-12-03",
+    "type": "semiconductor",
+    "generated_at": "2026-12-03T09:11:22+08:00",
+    "title": "半导体日报（2026-12-03）· news-digest 精选",
+    "summary": "news-digest 检索整理（2026-12-03），条目均附原文来源",
+    "sections": [
+      {
+        "key": "design",
+        "label": "芯片设计（IC Design）",
+        "items": [
+          {
+            "no": "DESIGN-01",
+            "title": "黄仁勋现身GTC推开放模型与太空计算",
+            "event": "12月2日黄仁勋意外现身华盛顿英伟达GTC圆桌讨论，强调AI需加快发展、开放模型有助安全，并参观与SpaceX合作的Kyber Galaxy太空计算展台。",
+            "reason": "英伟达重新公开亮相叠加太空算力方案，影响AI基础设施与监管预期。",
+            "source": "https://egs.stcn.com/news/detail/2369625.html",
+            "sources": [
+              "https://egs.stcn.com/news/detail/2369625.html",
+              "https://news.qq.com/rain/a/20261203A05S1J00"
+            ]
+          },
+          {
+            "no": "DESIGN-02",
+            "title": "AMD预计2030年服务器CPU市场规模达2200亿美元",
+            "event": "AMD首席技术官Papermaster在瑞银大会表示，Agentic AI推动服务器CPU需求，预计2030年整体可寻址市场达2200亿美元，公司2027年服务器业务收入有望翻倍。",
+            "reason": "智能体集群调度与隔离运行环境成为服务器CPU新增长点。",
+            "source": "https://www.cls.cn/detail/2551373",
+            "sources": [
+              "https://www.cls.cn/detail/2551373",
+              "https://news.qq.com/rain/a/20261203A05S1J00"
+            ]
+          },
+          {
+            "no": "DESIGN-03",
+            "title": "定制HBM基底芯片设计升温，联发科、Marvell、博通同时加码",
+            "event": "云服务商要求为ASIC量身设计存储架构，竞争从计算芯片延伸至HBM基底芯片、数据接口与封装整合，存储原厂主导的分工面临调整。",
+            "reason": "系统厂商绕过传统HBM分工直接定义存储架构，重塑芯片设计价值分配。",
+            "source": "http://mp.weixin.qq.com/s?__biz=MzYzOTM3NTgyNw==&mid=2247483714&idx=1&sn=67dca996ebc3f3d64680c955537e6be3&chksm=f183ac887863862366028cb492e59955eaab551b71a24f08990e80fcc1576aaeb1a0288566a0#rd",
+            "sources": [
+              "http://mp.weixin.qq.com/s?__biz=MzYzOTM3NTgyNw==&mid=2247483714&idx=1&sn=67dca996ebc3f3d64680c955537e6be3&chksm=f183ac887863862366028cb492e59955eaab551b71a24f08990e80fcc1576aaeb1a0288566a0#rd"
+            ]
+          },
+          {
+            "no": "DESIGN-04",
+            "title": "翱捷创芯引入长鑫芯越等战投，增资总额10亿元",
+            "event": "翱捷科技12月2日公告，控股子公司翱捷创芯拟引入长鑫科技旗下长鑫芯越等战略投资者，现金增资合计10亿元。",
+            "reason": "存储与通信芯片企业股权绑定，指向3D DRAM与AI ASIC协同布局。",
+            "source": "https://www.cls.cn/detail/2551373",
+            "sources": [
+              "https://www.cls.cn/detail/2551373",
+              "https://www.163.com/dy/article/LD7824HP0519DDQ2.html"
+            ]
+          },
+          {
+            "no": "DESIGN-05",
+            "title": "中微半导车规MCU累计出货超4000万颗，价格趋稳",
+            "event": "中微半导在上证e互动披露，车规MCU累计出货超4000万颗、产能利用率较高，未交订单减少，价格趋稳且暂无涨价迹象。",
+            "reason": "与海外大厂收紧配额形成对照，国产MCU出现替代验证窗口。",
+            "source": "http://mp.weixin.qq.com/s?__biz=MzcwODQ1MTY2Nw==&mid=2247484146&idx=1&sn=054a0267467d008dbfbde8cc9dc3d000&chksm=f44b04f36e8d1fa4a3a1795e875f50318ce3cb64432fffc4b77d45c906d1f7e03e0308c9d378#rd",
+            "sources": [
+              "http://mp.weixin.qq.com/s?__biz=MzcwODQ1MTY2Nw==&mid=2247484146&idx=1&sn=054a0267467d008dbfbde8cc9dc3d000&chksm=f44b04f36e8d1fa4a3a1795e875f50318ce3cb64432fffc4b77d45c906d1f7e03e0308c9d378#rd"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "mfg",
+        "label": "晶圆制造·代工·存储",
+        "items": [
+          {
+            "no": "MFG-01",
+            "title": "AMD警告内存供应紧张或持续至2030年",
+            "event": "AMD首席技术官表示行业处于内存供应受限环境，部分供应商预计短缺延续至2030年，可能限制服务器市场增长；公司称2027年业务增长已获内存、基板与先进封装供应保障。",
+            "reason": "存储紧缺从周期波动演变为多年供给约束，牵动服务器与PC出货预期。",
+            "source": "https://news.qq.com/rain/a/20261203A05S1J00",
+            "sources": [
+              "https://news.qq.com/rain/a/20261203A05S1J00",
+              "https://finance.eastmoney.com/news/1353,202612023945775057.html"
+            ]
+          },
+          {
+            "no": "MFG-02",
+            "title": "长鑫新一代32Gb DDR5颗粒量产",
+            "event": "12月2日消息称长鑫新一代大容量DRAM颗粒量产，单颗容量翻倍至32Gb，工艺升级至第五代，可用于RDIMM与MRDIMM。",
+            "reason": "国产DRAM向服务器内存二供评估迈进一步。",
+            "source": "http://mp.weixin.qq.com/s?__biz=MzcwODQ1MTY2Nw==&mid=2247484146&idx=1&sn=054a0267467d008dbfbde8cc9dc3d000&chksm=f44b04f36e8d1fa4a3a1795e875f50318ce3cb64432fffc4b77d45c906d1f7e03e0308c9d378#rd",
+            "sources": [
+              "http://mp.weixin.qq.com/s?__biz=MzcwODQ1MTY2Nw==&mid=2247484146&idx=1&sn=054a0267467d008dbfbde8cc9dc3d000&chksm=f44b04f36e8d1fa4a3a1795e875f50318ce3cb64432fffc4b77d45c906d1f7e03e0308c9d378#rd"
+            ]
+          },
+          {
+            "no": "MFG-03",
+            "title": "存储现货三连跌，部分DDR颗粒跌破合约价",
+            "event": "12月2日渠道SSD、eMMC现货价继续下调，DDR颗粒连续阴跌且部分跌破合约价，厂商压价试探买盘、以价换量效果有限。",
+            "reason": "现货与合约价差收窄，存储超级周期出现分化信号。",
+            "source": "http://mp.weixin.qq.com/s?__biz=MzcwODQ1MTY2Nw==&mid=2247484146&idx=1&sn=054a0267467d008dbfbde8cc9dc3d000&chksm=f44b04f36e8d1fa4a3a1795e875f50318ce3cb64432fffc4b77d45c906d1f7e03e0308c9d378#rd",
+            "sources": [
+              "http://mp.weixin.qq.com/s?__biz=MzcwODQ1MTY2Nw==&mid=2247484146&idx=1&sn=054a0267467d008dbfbde8cc9dc3d000&chksm=f44b04f36e8d1fa4a3a1795e875f50318ce3cb64432fffc4b77d45c906d1f7e03e0308c9d378#rd"
+            ]
+          },
+          {
+            "no": "MFG-04",
+            "title": "华润微四季度产线满载，按毛利管控挑单",
+            "event": "华润微调研纪要显示四季度产线利用率始终满载，部分产品需求超过现有产能，公司按毛利管控优先战略客户与高毛利产品。",
+            "reason": "国产IDM产能趋紧，普通订单排位后移。",
+            "source": "http://mp.weixin.qq.com/s?__biz=MzcwODQ1MTY2Nw==&mid=2247484146&idx=1&sn=054a0267467d008dbfbde8cc9dc3d000&chksm=f44b04f36e8d1fa4a3a1795e875f50318ce3cb64432fffc4b77d45c906d1f7e03e0308c9d378#rd",
+            "sources": [
+              "http://mp.weixin.qq.com/s?__biz=MzcwODQ1MTY2Nw==&mid=2247484146&idx=1&sn=054a0267467d008dbfbde8cc9dc3d000&chksm=f44b04f36e8d1fa4a3a1795e875f50318ce3cb64432fffc4b77d45c906d1f7e03e0308c9d378#rd"
+            ]
+          },
+          {
+            "no": "MFG-05",
+            "title": "美光向客户提供1γ工艺64GB CSODIMM/CUDIMM样品",
+            "event": "美光宣布已向业界提供基于1γ（第六代10nm级）DRAM技术的64GB CSODIMM与CUDIMM内存模组样品，数据速率最高9200MT/s。",
+            "reason": "DDR5模组速度提升，服务器与客户端内存迭代继续推进。",
+            "source": "https://www.cls.cn/detail/2551334",
+            "sources": [
+              "https://www.cls.cn/detail/2551334"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "packaging",
+        "label": "先进封装与封测",
+        "items": [
+          {
+            "no": "PKG-01",
+            "title": "三佳科技3.5亿元先进封装产业化项目计划年底奠基",
+            "event": "三佳科技在机构调研中称，3.5亿元先进封装产业化项目计划年底开工、2028年建成投产，主要产品为先进封装设备及模具。",
+            "reason": "国内资本开支从整机向封装设备、模具与材料细分环节扩散。",
+            "source": "https://4g.stockstar.com/detail/RB2026120300000574",
+            "sources": [
+              "https://4g.stockstar.com/detail/RB2026120300000574",
+              "http://mp.weixin.qq.com/s?__biz=MzYzOTM3NTgyNw==&mid=2247483714&idx=1&sn=67dca996ebc3f3d64680c955537e6be3&chksm=f183ac887863862366028cb492e59955eaab551b71a24f08990e80fcc1576aaeb1a0288566a0#rd"
+            ]
+          },
+          {
+            "no": "PKG-02",
+            "title": "Aspeed与日月光、矽品结盟锁定CoWoS与HBM排程",
+            "event": "台积电3nm与CoWoS资源双重紧缩背景下，Aspeed与封测厂结盟，通过封装测试协调提高HBM与CoWoS排程及良率能见度。",
+            "reason": "封测端话语权由代工执行向供应链协调迁移。",
+            "source": "http://mp.weixin.qq.com/s?__biz=MzYzOTM3NTgyNw==&mid=2247483714&idx=1&sn=67dca996ebc3f3d64680c955537e6be3&chksm=f183ac887863862366028cb492e59955eaab551b71a24f08990e80fcc1576aaeb1a0288566a0#rd",
+            "sources": [
+              "http://mp.weixin.qq.com/s?__biz=MzYzOTM3NTgyNw==&mid=2247483714&idx=1&sn=67dca996ebc3f3d64680c955537e6be3&chksm=f183ac887863862366028cb492e59955eaab551b71a24f08990e80fcc1576aaeb1a0288566a0#rd"
+            ]
+          },
+          {
+            "no": "PKG-03",
+            "title": "华为自研HBM采用五层晶圆对晶圆混合键合",
+            "event": "披露的华为定制化HBM路线采用五层WoW混合键合，将内存控制器集成进堆叠，具备64通道、4096个数据接口，接口数量为HBM4标准两倍。",
+            "reason": "差异化堆叠路线面向自有算力，仍需良率与成本爬坡。",
+            "source": "http://mp.weixin.qq.com/s?__biz=MzYzOTM3NTgyNw==&mid=2247483714&idx=1&sn=67dca996ebc3f3d64680c955537e6be3&chksm=f183ac887863862366028cb492e59955eaab551b71a24f08990e80fcc1576aaeb1a0288566a0#rd",
+            "sources": [
+              "http://mp.weixin.qq.com/s?__biz=MzYzOTM3NTgyNw==&mid=2247483714&idx=1&sn=67dca996ebc3f3d64680c955537e6be3&chksm=f183ac887863862366028cb492e59955eaab551b71a24f08990e80fcc1576aaeb1a0288566a0#rd"
+            ]
+          },
+          {
+            "no": "PKG-04",
+            "title": "无锡长电先进封装项目完成备案，青锋50亿产线奠基",
+            "event": "无锡披露长电科技先进封装与高性能测试平台项目完成备案，青锋半导体光电异构集成先进封装产线总投资约50亿元并已奠基。",
+            "reason": "地方重大项目集中落地，先进封装与测试产能持续扩张。",
+            "source": "https://www.wuxi.gov.cn/doc/2026/12/03/4866003.shtml",
+            "sources": [
+              "https://www.wuxi.gov.cn/doc/2026/12/03/4866003.shtml"
+            ]
+          },
+          {
+            "no": "PKG-05",
+            "title": "通富微电攻坚2nm并扩充高端封测产能",
+            "event": "通富超威苏州与槟城上半年营收创新高，围绕AI与高算力扩充高端封测产能；公司在2025年3nm工艺投产基础上重点攻坚2nm节点。",
+            "reason": "AI与服务器芯片封测需求推动国内OSAT技术节点升级。",
+            "source": "https://m.10jqka.com.cn/20261203/c682478857.shtml",
+            "sources": [
+              "https://m.10jqka.com.cn/20261203/c682478857.shtml"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "equipment",
+        "label": "半导体设备与零部件",
+        "items": [
+          {
+            "no": "EQUIP-01",
+            "title": "中信建投：设备零部件现全链条涨价，定价权上移",
+            "event": "12月2日晚研报指出半导体产业链定价权从芯片终端向设备与零部件结构性上移，阀门管路、陶瓷件、射频电源与GAS BOX等品类受益于海外交期延长与国产替代。",
+            "reason": "零部件供给弹性最差，缺货正转化为量价齐升机会。",
+            "source": "https://news.qq.com/rain/a/20261203A05VPP00",
+            "sources": [
+              "https://news.qq.com/rain/a/20261203A05VPP00",
+              "http://mp.weixin.qq.com/s?__biz=MzYzOTM3NTgyNw==&mid=2247483714&idx=1&sn=67dca996ebc3f3d64680c955537e6be3&chksm=f183ac887863862366028cb492e59955eaab551b71a24f08990e80fcc1576aaeb1a0288566a0#rd"
+            ]
+          },
+          {
+            "no": "EQUIP-02",
+            "title": "NGK投资2065亿日元扩产半导体陶瓷零部件",
+            "event": "日本NGK将在日本、美国、马来西亚投资约2065亿日元，使晶圆承载陶瓷基座与设备腔体部件产能分别提高约70%，预计2030年需求达2025年两倍。",
+            "reason": "前道核心耗材需求超供给，海外龙头扩产映射赛道高景气。",
+            "source": "https://3g.china.com/act/redian/13004758/20261203/49931356.html",
+            "sources": [
+              "https://3g.china.com/act/redian/13004758/20261203/49931356.html",
+              "https://news.qq.com/rain/a/20261203A0579R00"
+            ]
+          },
+          {
+            "no": "EQUIP-03",
+            "title": "赛腾股份前道检测设备项目进入安装调试",
+            "event": "赛腾股份子公司苏州欧帝半导体专用设备项目建设进入收尾，1号楼完成85%、2号楼完成95%，总投资10亿元，达产后年产1200台套设备。",
+            "reason": "国产晶圆缺陷检测设备第二曲线进入产能落地阶段。",
+            "source": "http://mp.weixin.qq.com/s?__biz=MzYzOTM3NTgyNw==&mid=2247483714&idx=1&sn=67dca996ebc3f3d64680c955537e6be3&chksm=f183ac887863862366028cb492e59955eaab551b71a24f08990e80fcc1576aaeb1a0288566a0#rd",
+            "sources": [
+              "http://mp.weixin.qq.com/s?__biz=MzYzOTM3NTgyNw==&mid=2247483714&idx=1&sn=67dca996ebc3f3d64680c955537e6be3&chksm=f183ac887863862366028cb492e59955eaab551b71a24f08990e80fcc1576aaeb1a0288566a0#rd"
+            ]
+          },
+          {
+            "no": "EQUIP-04",
+            "title": "精测电子半导体业务在手订单约36.57亿元",
+            "event": "市场梳理显示精测电子半导体业务在手订单约36.57亿元，同比增长105.34%，占公司在手订单比重约67%。",
+            "reason": "量测检测设备订单高增，反映国产设备景气延续。",
+            "source": "https://baijiahao.baidu.com/s?id=1883471426398145645&wfr=spider&for=pc",
+            "sources": [
+              "https://baijiahao.baidu.com/s?id=1883471426398145645&wfr=spider&for=pc"
+            ]
+          },
+          {
+            "no": "EQUIP-05",
+            "title": "Terafab拟向ASML采购约400亿美元EUV设备",
+            "event": "马斯克旗下特斯拉与SpaceX芯片项目Terafab考虑采购至多100台EUV光刻机、总值约400亿美元，并计划2032年实现月产100万片晶圆；ASML至少一台EUV交付已推迟至2027年初。",
+            "reason": "超大规模芯片项目提前锁定光刻产能，设备交付成为落地瓶颈。",
+            "source": "https://usstock.jrj.com.cn/2026/12/03083559366105.shtml",
+            "sources": [
+              "https://usstock.jrj.com.cn/2026/12/03083559366105.shtml"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "economy": {
+    "schema_version": 1,
+    "date": "2026-12-03",
+    "type": "economy",
+    "generated_at": "2026-12-03T09:11:22+08:00",
+    "title": "经济日报（2026-12-03）· news-digest 精选",
+    "summary": "news-digest 检索整理（2026-12-03），条目均附原文来源",
+    "sections": [
+      {
+        "key": "domestic",
+        "label": "国内经济热点",
+        "items": [
+          {
+            "no": "CN-01",
+            "title": "A股12月2日缩量反弹，成交超1.8万亿元",
+            "event": "上证指数涨0.40%报3667.76点，深证成指涨0.55%，创业板指涨0.62%，沪深京三市成交超1.8万亿元，华为昇腾、网络安全与太空算力概念活跃。",
+            "reason": "算力与半导体主线带动指数修复，市场广度明显改善。",
+            "source": "https://news.qq.com/rain/a/20261203A059K800",
+            "sources": [
+              "https://news.qq.com/rain/a/20261203A059K800",
+              "https://news.10jqka.com.cn/20261203/c682477114.shtml"
+            ]
+          },
+          {
+            "no": "CN-02",
+            "title": "央行开展7060亿元隔夜逆回购，单日净回笼11910亿元",
+            "event": "12月2日央行开展7060亿元隔夜逆回购，因前日操作到期实现净回笼11910亿元；DR007下降超8bp至1.30%下方，资金面依旧宽松。",
+            "reason": "大额到期未改资金价格下行，短端流动性仍充裕。",
+            "source": "https://c.m.163.com/news/a/LD738P0H05198RSU.html",
+            "sources": [
+              "https://c.m.163.com/news/a/LD738P0H05198RSU.html"
+            ]
+          },
+          {
+            "no": "CN-03",
+            "title": "李强会见世行、IMF与世贸组织负责人",
+            "event": "国务院总理李强在厦门表示将保持宏观政策力度，根据需要加强逆周期调节，坚定实施扩大内需战略，推动消费提质扩容并激发民间投资活力。",
+            "reason": "高层释放稳增长与扩大开放信号，影响后续政策预期。",
+            "source": "https://www.cnfin.com/gs-lb/detail/20261203/4503679_1.html",
+            "sources": [
+              "https://www.cnfin.com/gs-lb/detail/20261203/4503679_1.html",
+              "https://news.qq.com/rain/a/20261203A050SL00"
+            ]
+          },
+          {
+            "no": "CN-04",
+            "title": "财政部将于12月9日在香港发行90亿元人民币国债",
+            "event": "财政部公告将于12月9日在香港发行2026年第六期人民币国债，规模90亿元。",
+            "reason": "离岸人民币债券供给增加，有助于完善离岸收益率曲线。",
+            "source": "https://news.qq.com/rain/a/20261203A055VI00",
+            "sources": [
+              "https://news.qq.com/rain/a/20261203A055VI00"
+            ]
+          },
+          {
+            "no": "CN-05",
+            "title": "11月A股新开户201.28万户，环比增34.13%",
+            "event": "上交所数据显示11月A股新开户201.28万户，环比增长34.13%，2026年累计新开3063.94万户、同比增长23.35%。",
+            "reason": "开户数回升显示场外资金入场意愿改善。",
+            "source": "https://news.10jqka.com.cn/20261203/c682477114.shtml",
+            "sources": [
+              "https://news.10jqka.com.cn/20261203/c682477114.shtml"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "overseas",
+        "label": "国际经济热点",
+        "items": [
+          {
+            "no": "INT-01",
+            "title": "美股分化，道指七连涨而英伟达跌3%",
+            "event": "12月2日道指涨0.63%报51257.32点实现七连涨，标普500跌0.04%，纳指跌0.45%；英伟达收跌3%结束三连涨，费城半导体指数跌2.59%。",
+            "reason": "资金从AI硬件转向医疗与公用事业等防御板块。",
+            "source": "https://www.cls.cn/detail/2551334",
+            "sources": [
+              "https://www.cls.cn/detail/2551334",
+              "https://egs.stcn.com/news/detail/2369625.html"
+            ]
+          },
+          {
+            "no": "INT-02",
+            "title": "美国11月ADP就业增7.6万人，低于预期",
+            "event": "美国11月ADP就业人数增加7.6万人，低于市场预期的8万人，10月数据被大幅下修。",
+            "reason": "劳动力市场降温强化利率路径重估。",
+            "source": "https://finance.eastmoney.com/news/1353,202612023945775057.html",
+            "sources": [
+              "https://finance.eastmoney.com/news/1353,202612023945775057.html",
+              "https://news.qq.com/rain/a/20261203A059K800"
+            ]
+          },
+          {
+            "no": "INT-03",
+            "title": "黄金V形反弹重回3600美元上方，白银涨超3%",
+            "event": "COMEX黄金期货12月2日涨约1.65%报3687.6美元/盎司，结束两连跌；COMEX白银期货涨约3.52%报44.795美元/盎司。",
+            "reason": "ADP走弱与避险需求共同推动贵金属反弹。",
+            "source": "https://www.cls.cn/detail/2551334",
+            "sources": [
+              "https://www.cls.cn/detail/2551334"
+            ]
+          },
+          {
+            "no": "INT-04",
+            "title": "国际油价小幅收涨，油轮遇袭风险仍受关注",
+            "event": "WTI 1月合约结算价涨0.67%报86.99美元/桶，布伦特2月合约涨0.57%报95.33美元/桶，盘中冲高后回吐多数涨幅。",
+            "reason": "中东运输风险与美国商业库存增加形成拉锯。",
+            "source": "https://news.qq.com/rain/a/20261203A059K800",
+            "sources": [
+              "https://news.qq.com/rain/a/20261203A059K800"
+            ]
+          },
+          {
+            "no": "INT-05",
+            "title": "欧股全线上涨，英国富时100创收盘新高",
+            "event": "欧洲STOXX 600指数涨1.1%报656.02点创两周新高，德国DAX涨0.95%，法国CAC40涨1.72%，英国富时100涨1.29%创历史收盘新高。",
+            "reason": "能源与矿业股走强叠加机构上调评级，推动欧股普涨。",
+            "source": "https://news.qq.com/rain/a/20261203A050SL00",
+            "sources": [
+              "https://news.qq.com/rain/a/20261203A050SL00",
+              "https://www.cls.cn/detail/2551334"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "ai": {
+    "schema_version": 1,
+    "date": "2026-12-03",
+    "type": "ai",
+    "generated_at": "2026-12-03T09:11:22+08:00",
+    "title": "AI日报（2026-12-03）· news-digest 精选",
+    "summary": "news-digest 检索整理（2026-12-03），条目均附原文来源",
+    "sections": [
+      {
+        "key": "industry",
+        "label": "AI 行业动态",
+        "items": [
+          {
+            "no": "AI-01",
+            "title": "谷歌发布Gemini 4 Live与Live Translate实时语音模型",
+            "event": "12月3日谷歌DeepMind发布两款实时音频模型，Gemini 4 Live首音频延迟约0.39秒，Live Translate支持70多种语言实时互译，正逐步进入Gemini应用、搜索、翻译与Meet。",
+            "reason": "实时语音交互门槛下降，语音入口竞争进一步升温。",
+            "source": "https://m.10jqka.com.cn/20261203/c682482063.shtml",
+            "sources": [
+              "https://m.10jqka.com.cn/20261203/c682482063.shtml",
+              "https://finance.eastmoney.com/a/202612033946096716.html"
+            ]
+          },
+          {
+            "no": "AI-02",
+            "title": "Meta接近与Crux AI达成数百亿美元算力租约",
+            "event": "Meta接近租赁黑石与Alphabet支持的Crux AI约375兆瓦算力，交易总值预计数百亿美元，同时接近与谷歌云敲定五年TPU租赁协议。",
+            "reason": "外部算力租赁成为AI巨头补充自建数据中心的新路径。",
+            "source": "https://www.huxiu.com/brief/293532.html",
+            "sources": [
+              "https://www.huxiu.com/brief/293532.html",
+              "https://www.cls.cn/detail/2551334"
+            ]
+          },
+          {
+            "no": "AI-03",
+            "title": "ChatGPT Plus用户获个人智能体Dots",
+            "event": "OpenAI将个人智能体Dots扩展至全球ChatGPT Plus用户并扩大欧洲经济区、英国与瑞士覆盖，可与Salesforce业务信息结合处理持续任务。",
+            "reason": "个人智能体从试点走向规模化订阅分发。",
+            "source": "https://finance.eastmoney.com/a/202612033946096716.html",
+            "sources": [
+              "https://finance.eastmoney.com/a/202612033946096716.html",
+              "https://www.cls.cn/detail/2551334"
+            ]
+          },
+          {
+            "no": "AI-04",
+            "title": "黄仁勋公开呼吁支持开源AI模型",
+            "event": "黄仁勋在众议院闭门听证会上称开源模型对美国AI领先地位和创新自由重要，可帮助研究者检验模型安全并让初创企业构建新业务。",
+            "reason": "开源生态成为政策与产业竞争的共同焦点。",
+            "source": "https://news.qq.com/rain/a/20261203A0563J00",
+            "sources": [
+              "https://news.qq.com/rain/a/20261203A0563J00",
+              "https://news.qq.com/rain/a/20261203A05S1J00"
+            ]
+          },
+          {
+            "no": "AI-05",
+            "title": "RSI Bench测试显示当前模型尚难自我改进",
+            "event": "Scale AI推出递归式自我改进基准RSI Bench，覆盖模型架构、训练方法、评估与智能体框架等10类任务；测试显示最强模型整体性能约提升三分之一，但仍缺人类研究者的持续迭代动力。",
+            "reason": "自我改进能力评估为AI安全监管提供量化基准。",
+            "source": "https://news.qq.com/rain/a/20261203A05RCF00",
+            "sources": [
+              "https://news.qq.com/rain/a/20261203A05RCF00"
+            ]
+          },
+          {
+            "no": "AI-06",
+            "title": "Claude Opus 5接入小鼠脑电构建数字孪生体",
+            "event": "初创企业Exin将Claude Opus 5接入活体小鼠实验平台，实时读取脑电、肌电、加速度与视频数据并自主设计刺激；第三个晚上完成2185次刺激实验，预测准确率持续提升。",
+            "reason": "AI智能体开始参与闭环生命科学实验，但成果尚未同行评审。",
+            "source": "https://news.qq.com/rain/a/20261203A064H700",
+            "sources": [
+              "https://news.qq.com/rain/a/20261203A064H700"
+            ]
+          },
+          {
+            "no": "AI-07",
+            "title": "工信部启动“智赋万企”AI赋能中小企业全国行",
+            "event": "工信部提出到2028年底举办不少于1000场对接活动、累计服务不少于2万家中小企业，开发不少于1000个工业智能体并推广不少于1000个典型场景。",
+            "reason": "AI应用下沉至中小企业，工业智能体成为落地抓手。",
+            "source": "https://news.yunnan.cn/system/2026/12/03/034208604.shtml",
+            "sources": [
+              "https://news.yunnan.cn/system/2026/12/03/034208604.shtml"
+            ]
+          },
+          {
+            "no": "AI-08",
+            "title": "我国AI核心产业规模超1.2万亿元",
+            "event": "第二届“人工智能+”产业生态大会披露，我国AI核心产业规模超1.2万亿元、企业超6600家，规上制造业AI应用普及率超30%，国内活跃智能体数量超495万个。",
+            "reason": "产业规模与智能体活跃度同步扩张，应用侧进入密集落地期。",
+            "source": "https://news.qq.com/rain/a/20261203A068DG00",
+            "sources": [
+              "https://news.qq.com/rain/a/20261203A068DG00"
+            ]
+          },
+          {
+            "no": "AI-09",
+            "title": "腾讯混元Hy4单日Tokens调用量突破100万亿",
+            "event": "腾讯宣布Hy4系列模型单日Tokens调用量首破100万亿，OpenCode平台11月16日至30日Hy4 flash处理125万亿Tokens，独立试用用户达16.48万。",
+            "reason": "国产开源模型使用量快速放大，海外开发者占比提升。",
+            "source": "https://news.qq.com/rain/a/20261203A068DG00",
+            "sources": [
+              "https://news.qq.com/rain/a/20261203A068DG00",
+              "https://news.qq.com/rain/a/20261203A05VPP00"
+            ]
+          },
+          {
+            "no": "AI-10",
+            "title": "OpenAI洽谈部署300兆瓦自研推理芯片",
+            "event": "OpenAI正洽谈在软银旗下SB Energy德州园区部署约300兆瓦自研Jalapeno推理芯片，该芯片与博通合作设计，预计2027年底出货。",
+            "reason": "定制芯片降低对英伟达GPU依赖，云算力成本结构或生变。",
+            "source": "https://www.163.com/dy/article/LD7518D005198NMR.html",
+            "sources": [
+              "https://www.163.com/dy/article/LD7518D005198NMR.html",
+              "https://news.qq.com/rain/a/20261203A050SL00"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "technology": {
+    "schema_version": 1,
+    "date": "2026-12-03",
+    "type": "technology",
+    "generated_at": "2026-12-03T09:11:22+08:00",
+    "title": "科技日报（2026-12-03）· news-digest 精选",
+    "summary": "news-digest 检索整理（2026-12-03），条目均附原文来源",
+    "sections": [
+      {
+        "key": "tech",
+        "label": "科技前沿动态",
+        "items": [
+          {
+            "no": "TECH-01",
+            "title": "我国完成Tbps级星地激光通信无线实验验证",
+            "event": "中科院空天院联合多家单位在密云站完成超高速率激光通信实验，实现国内激光通信最高速率无线验证，为遥感卫星与6G卫星网络提供Tbps级方案。",
+            "reason": "星地激光通信从设想进入可验证阶段，利好激光终端与地面站链条。",
+            "source": "https://news.qq.com/rain/a/20261203A0563J00",
+            "sources": [
+              "https://news.qq.com/rain/a/20261203A0563J00",
+              "https://www.cls.cn/detail/2551346"
+            ]
+          },
+          {
+            "no": "TECH-02",
+            "title": "快舟十一号成功发射迪迩组合体",
+            "event": "12月2日19时56分快舟十一号在酒泉将迪迩六号、迪迩十一号空间试验器组合体送入预定轨道，搭载600公斤、76项装置开展微重力、太空生物医药与新材料试验。",
+            "reason": "民营货运飞船进入高频飞行期，商业化在轨服务加速。",
+            "source": "https://news.qq.com/rain/a/20261203A05VAS00",
+            "sources": [
+              "https://news.qq.com/rain/a/20261203A05VAS00"
+            ]
+          },
+          {
+            "no": "TECH-03",
+            "title": "PICO发布分体式头显Space Pro",
+            "event": "PICO Space Pro头戴部分264克，采用骁龙至尊空间计算处理器与自研Luna芯片、双眼8K级Micro-OLED屏，16GB+256GB版售价15999元，首销13499元。",
+            "reason": "分体式设计把重量与散热移出头戴端，探索MR轻量化路径。",
+            "source": "https://www.163.com/dy/article/LD7814I70511CSAO.html",
+            "sources": [
+              "https://www.163.com/dy/article/LD7814I70511CSAO.html",
+              "https://www.cls.cn/detail/2551373"
+            ]
+          },
+          {
+            "no": "TECH-04",
+            "title": "工信部拟为人形机器人制定强制性伦理国标",
+            "event": "工信部就《人形机器人 伦理设计要求》公开征求意见，拟要求开机持续提示机器人身份、亲密交互需确认、情感模式一键关闭，并规范生物特征加密存储与报废数据销毁。",
+            "reason": "伦理与数据要求正从倡议转为具体产品约束。",
+            "source": "https://www.cnfin.com/gs-lb/detail/20261203/4503679_1.html",
+            "sources": [
+              "https://www.cnfin.com/gs-lb/detail/20261203/4503679_1.html",
+              "https://www.163.com/dy/article/LD7824HP0519DDQ2.html"
+            ]
+          },
+          {
+            "no": "TECH-05",
+            "title": "比亚迪获时速120公里L3自动驾驶测试牌照",
+            "event": "比亚迪宣布获得时速120公里L3自动驾驶测试牌照，多辆L3自动驾驶车型已投入实测。",
+            "reason": "高速场景L3测试推进，自动驾驶商业化再进一步。",
+            "source": "https://news.qq.com/rain/a/20261203A050SL00",
+            "sources": [
+              "https://news.qq.com/rain/a/20261203A050SL00"
+            ]
+          },
+          {
+            "no": "TECH-06",
+            "title": "Jeff Dean创业公司Discovery Loop获12亿美元种子轮",
+            "event": "前谷歌首席科学家Jeff Dean联合Sanjay Ghemawat等人创立Discovery Loop，披露由Radical Ventures与Khosla Ventures领投的12亿美元种子轮，团队已运行逾5000次自动化改进循环。",
+            "reason": "顶级科学家团队加码AI做科研，早期融资规模罕见。",
+            "source": "http://mp.weixin.qq.com/s?__biz=MzI2NTc4MTExNg==&mid=2247483739&idx=1&sn=1d4599980340395cc9a959efadf8fa21&chksm=eb3ac20533386be66cdbd20722b0267b860db7e6d061c66a9d30fb7b2056ea490544f1cee5df#rd",
+            "sources": [
+              "http://mp.weixin.qq.com/s?__biz=MzI2NTc4MTExNg==&mid=2247483739&idx=1&sn=1d4599980340395cc9a959efadf8fa21&chksm=eb3ac20533386be66cdbd20722b0267b860db7e6d061c66a9d30fb7b2056ea490544f1cee5df#rd"
+            ]
+          },
+          {
+            "no": "TECH-07",
+            "title": "鸿擎科技发布“京雄科创号”一箭十星任务",
+            "event": "鸿擎科技在雄安发布一箭十星任务，十颗智能遥感卫星同步研制与总装，将通过高分辨率光学遥感、星载智能计算与多星协同开展在轨验证。",
+            "reason": "低轨星座从单星验证走向多星批产。",
+            "source": "https://news.qq.com/rain/a/20261203A0563J00",
+            "sources": [
+              "https://news.qq.com/rain/a/20261203A0563J00"
+            ]
+          },
+          {
+            "no": "TECH-08",
+            "title": "Anthropic量子攻击算法引发网络安全重估",
+            "event": "报道称Anthropic提出针对部分结构化格问题的量子攻击算法，涉及后量子密码标准所依赖数学基础；A股网络安全概念当日走强。",
+            "reason": "后量子密码迁移紧迫性上升，安全产业需求或扩容。",
+            "source": "https://m.10jqka.com.cn/20261203/c682482063.shtml",
+            "sources": [
+              "https://m.10jqka.com.cn/20261203/c682482063.shtml"
+            ]
+          },
+          {
+            "no": "TECH-09",
+            "title": "天智航骨科手术机器人通过FDA 510(k)审查",
+            "event": "天智航公告其骨科手术机器人产品通过美国FDA 510(k)审查。",
+            "reason": "国产手术机器人取得美国市场准入进展。",
+            "source": "https://www.163.com/dy/article/LD7824HP0519DDQ2.html",
+            "sources": [
+              "https://www.163.com/dy/article/LD7824HP0519DDQ2.html"
+            ]
+          },
+          {
+            "no": "TECH-10",
+            "title": "英伟达加入智能体安全运营中心联盟",
+            "event": "英伟达正式加入Agentic SOC Alliance，联盟将共同定义开放、可互操作的AI驱动安全运营架构，聚焦智能体安全。",
+            "reason": "智能体安全从单点工具走向行业联盟标准化。",
+            "source": "https://news.qq.com/rain/a/20261203A050SL00",
+            "sources": [
+              "https://news.qq.com/rain/a/20261203A050SL00"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "digital": {
+    "schema_version": 1,
+    "date": "2026-12-03",
+    "type": "digital",
+    "generated_at": "2026-12-03T09:11:22+08:00",
+    "title": "数码日报（2026-12-03）· news-digest 精选",
+    "summary": "news-digest 检索整理（2026-12-03），条目均附原文来源",
+    "sections": [
+      {
+        "key": "digital",
+        "label": "数码产品动态",
+        "items": [
+          {
+            "no": "DIGI-01",
+            "title": "PICO Space Pro头显正式开售",
+            "event": "字节跳动旗下PICO Space Pro发布，256GB版15999元、首销13499元，512GB版17499元、首销14999元，支持眼动手势与180度沉浸视频生成。",
+            "reason": "国产品牌在MR头显轻量化与空间内容生成上同步推进。",
+            "source": "https://www.cls.cn/detail/2551373",
+            "sources": [
+              "https://www.cls.cn/detail/2551373",
+              "https://www.163.com/dy/article/LD6KGBSS0511CMF5.html"
+            ]
+          },
+          {
+            "no": "DIGI-02",
+            "title": "影石Ace Pro 3首销拿下三大平台销量第一",
+            "event": "影石新一代旗舰运动相机Ace Pro 3售价3298元起，搭载自动对焦、徕卡可换镜头与机械可变光圈，上市首日拿下抖音、京东、天猫运动相机单品销量第一。",
+            "reason": "运动相机向多焦段与智能对焦演进，首销表现超预期。",
+            "source": "https://news.qq.com/rain/a/20261203A05VAE00",
+            "sources": [
+              "https://news.qq.com/rain/a/20261203A05VAE00",
+              "https://finance.sina.cn/tech/2026-12-03/detail-inkavcqp2293945.d.html"
+            ]
+          },
+          {
+            "no": "DIGI-03",
+            "title": "富士发布X-T6无反相机与二代50-140mm镜头",
+            "event": "富士在巴黎X Summit发布X-T6，搭载4020万像素传感器、8K/30p视频与8档防抖，国内单机身13390元，XF50-140mm F2.8 II减重38%。",
+            "reason": "高像素与轻量化长焦并行，影像旗舰竞争延续。",
+            "source": "https://www.163.com/dy/article/LD7814I70511CSAO.html",
+            "sources": [
+              "https://www.163.com/dy/article/LD7814I70511CSAO.html"
+            ]
+          },
+          {
+            "no": "DIGI-04",
+            "title": "DOOGEE将发布三款阔屏LCD手机",
+            "event": "DOOGEE宣布12月8日至11日在迪拜GITEX GLOBAL 2026展出Wide Core、Wide Lite与Wide Mini，屏幕分别为6.38、6.18与5.26英寸。",
+            "reason": "小屏与LCD细分需求仍存在差异化供给空间。",
+            "source": "https://www.163.com/dy/article/LD6KGBSS0511CMF5.html",
+            "sources": [
+              "https://www.163.com/dy/article/LD6KGBSS0511CMF5.html"
+            ]
+          },
+          {
+            "no": "DIGI-05",
+            "title": "比亚迪方程豹鲨鱼皮卡国内上市，21.68万元",
+            "event": "比亚迪首款皮卡方程豹鲨鱼国内上市，售价21.68万元，采用DMO混动平台，具备2.5吨拖挂资质与6kW对外放电，提供六种原厂改装方案。",
+            "reason": "新能源皮卡市场新增混动选择。",
+            "source": "https://www.ithome.com/1/036/066.htm",
+            "sources": [
+              "https://www.ithome.com/1/036/066.htm",
+              "https://news.qq.com/rain/a/20261203A050SL00"
+            ]
+          },
+          {
+            "no": "DIGI-06",
+            "title": "Bose推出699元有线主动降噪耳机",
+            "event": "Bose推出售价699元的有线主动降噪耳机，保留QC20思路并提供织物收纳包，主打无需单独充电与均衡听感。",
+            "reason": "有线降噪细分品类回归，满足特定用户无续航焦虑需求。",
+            "source": "https://so.html5.qq.com/page/real/search_news?docid=70000021_2266b10be9b61852",
+            "sources": [
+              "https://so.html5.qq.com/page/real/search_news?docid=70000021_2266b10be9b61852"
+            ]
+          },
+          {
+            "no": "DIGI-07",
+            "title": "阿里Qoder推出云端助手QBot",
+            "event": "阿里编程工具Qoder在0.6.1版推出云端助手QBot，可在云电脑持续处理任务并将结果回传对话，也支持调用获授权的本地设备。",
+            "reason": "编程工具从本地插件走向云端常驻智能体。",
+            "source": "https://www.163.com/dy/article/LD7814I70511CSAO.html",
+            "sources": [
+              "https://www.163.com/dy/article/LD7814I70511CSAO.html"
+            ]
+          },
+          {
+            "no": "DIGI-08",
+            "title": "即梦AI发布Seed3D 3.0",
+            "event": "即梦AI发布Seed3D 3.0，上传同一主体最多6张不同视角图片即可生成带颜色与纹理的3D模型，并可接入3D导演台调整走位与运镜。",
+            "reason": "3D生成从单图猜测走向多视角可控建模。",
+            "source": "http://mp.weixin.qq.com/s?__biz=MzI2NTc4MTExNg==&mid=2247483739&idx=1&sn=1d4599980340395cc9a959efadf8fa21&chksm=eb3ac20533386be66cdbd20722b0267b860db7e6d061c66a9d30fb7b2056ea490544f1cee5df#rd",
+            "sources": [
+              "http://mp.weixin.qq.com/s?__biz=MzI2NTc4MTExNg==&mid=2247483739&idx=1&sn=1d4599980340395cc9a959efadf8fa21&chksm=eb3ac20533386be66cdbd20722b0267b860db7e6d061c66a9d30fb7b2056ea490544f1cee5df#rd"
+            ]
+          },
+          {
+            "no": "DIGI-09",
+            "title": "华硕灵耀X 14上架，售价9999元",
+            "event": "华硕灵耀X 14轻薄本上架，采用14英寸OLED触屏、A面个性迷你屏与NumberPad触控板，机身约1.4kg、厚15.9mm，原价9999元。",
+            "reason": "双屏与个性化外屏成为高端轻薄本差异化方向。",
+            "source": "https://www.ithome.com/1/036/066.htm",
+            "sources": [
+              "https://www.ithome.com/1/036/066.htm"
+            ]
+          },
+          {
+            "no": "DIGI-10",
+            "title": "小米发布Xiaomi-Robotics-U1具身模型",
+            "event": "小米发布Xiaomi-Robotics-U1，官方称在1至8小时真机示范条件下，加入U1编辑数据训练后机器人未见环境任务成功率从11.1%提升至82.2%。",
+            "reason": "具身智能模型开始强调少量真机示范后的泛化能力。",
+            "source": "http://mp.weixin.qq.com/s?__biz=MzI2NTc4MTExNg==&mid=2247483739&idx=1&sn=1d4599980340395cc9a959efadf8fa21&chksm=eb3ac20533386be66cdbd20722b0267b860db7e6d061c66a9d30fb7b2056ea490544f1cee5df#rd",
+            "sources": [
+              "http://mp.weixin.qq.com/s?__biz=MzI2NTc4MTExNg==&mid=2247483739&idx=1&sn=1d4599980340395cc9a959efadf8fa21&chksm=eb3ac20533386be66cdbd20722b0267b860db7e6d061c66a9d30fb7b2056ea490544f1cee5df#rd"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "sports": {
+    "schema_version": 1,
+    "date": "2026-12-03",
+    "type": "sports",
+    "generated_at": "2026-12-03T09:11:22+08:00",
+    "title": "体育日报（2026-12-03）· news-digest 精选",
+    "summary": "news-digest 检索整理（2026-12-03），条目均附原文来源",
+    "sections": [
+      {
+        "key": "sports",
+        "label": "体育新闻",
+        "items": [
+          {
+            "no": "SPORT-01",
+            "title": "切尔西2-1补时逆转绝杀水晶宫",
+            "event": "12月3日凌晨英超第13轮，马特塔第49分钟为水晶宫破门，科尔维尔第94分钟扳平，埃斯特旺读秒绝杀，切尔西终结三连败、水晶宫遭遇七连败。",
+            "reason": "两粒补时进球改写战局，切尔西止住下滑势头。",
+            "source": "https://news.qq.com/rain/a/20261203A05KO500",
+            "sources": [
+              "https://news.qq.com/rain/a/20261203A05KO500",
+              "https://news.qq.com/rain/a/20261203A05RGT00"
+            ]
+          },
+          {
+            "no": "SPORT-02",
+            "title": "利物浦2-1桑德兰，巴尔科拉补时绝杀",
+            "event": "英超第13轮利物浦主场作战，维尔茨第9分钟破门、伊西多尔扳平，替补登场的巴尔科拉补时第5分钟完成绝杀，利物浦近4轮取得3胜。",
+            "reason": "维尔茨本赛季13场英超直接参与8球，追平上赛季全季数据。",
+            "source": "https://news.qq.com/rain/a/20261203A05RGT00",
+            "sources": [
+              "https://news.qq.com/rain/a/20261203A05RGT00",
+              "https://news.qq.com/rain/a/20261203A05KO500"
+            ]
+          },
+          {
+            "no": "SPORT-03",
+            "title": "曼城2-0利兹联，结束六轮不胜",
+            "event": "英超第13轮曼城主场依靠多库助攻恩佐破门与哈兰德单刀建功，2-0战胜利兹联，积26分升至第二，利兹联积20分列第七。",
+            "reason": "曼城拿到近六轮首胜，积分榜位置回升。",
+            "source": "https://news.qq.com/rain/a/20261203A05KO500",
+            "sources": [
+              "https://news.qq.com/rain/a/20261203A05KO500"
+            ]
+          },
+          {
+            "no": "SPORT-04",
+            "title": "曼联1-2不敌纽卡，11轮不胜深陷降级区",
+            "event": "英超第13轮曼联主场1-2负于纽卡斯尔，联赛连续11轮未能取胜，仍排在积分榜第19位。",
+            "reason": "曼联持续低迷，保级压力进一步加大。",
+            "source": "https://news.qq.com/rain/a/20261203A05KO500",
+            "sources": [
+              "https://news.qq.com/rain/a/20261203A05KO500"
+            ]
+          },
+          {
+            "no": "SPORT-05",
+            "title": "阿森纳英超三连平",
+            "event": "英超第13轮阿森纳再度战平，联赛连续三轮收获平局，积分榜领先优势受到蚕食。",
+            "reason": "争冠球队稳定性出现波动。",
+            "source": "https://news.qq.com/rain/a/20261203A05RGT00",
+            "sources": [
+              "https://news.qq.com/rain/a/20261203A05RGT00"
+            ]
+          },
+          {
+            "no": "SPORT-06",
+            "title": "国米1-0热那亚晋级意大利杯八强",
+            "event": "意大利杯1/8决赛，帕瓦尔第33分钟头球破门，普罗维德尔第94分钟扑出点球，国际米兰1-0晋级八强。",
+            "reason": "国米在密集赛程中保持杯赛竞争力。",
+            "source": "https://news.qq.com/rain/a/20261203A00LZ800",
+            "sources": [
+              "https://news.qq.com/rain/a/20261203A00LZ800"
+            ]
+          },
+          {
+            "no": "SPORT-07",
+            "title": "巴萨2-1双杀马竞，联赛五连胜领跑",
+            "event": "西甲第23轮巴萨主场2-1击败马竞，拉菲尼亚点射、亚马尔破门，戴维为马竞扳回一城；巴萨积42分以6分优势领跑。",
+            "reason": "亚马尔造点并破门，巴萨各项赛事取得七连胜。",
+            "source": "https://www.toutiao.com/a7714837693922050614",
+            "sources": [
+              "https://www.toutiao.com/a7714837693922050614"
+            ]
+          },
+          {
+            "no": "SPORT-08",
+            "title": "常冰玉6-4淘汰塞尔比，晋级斯诺克英锦赛八强",
+            "event": "12月3日凌晨英锦赛16进8轮次，中国选手常冰玉打出单杆140分与五杆50+，6-4击败卫冕冠军塞尔比，1/4决赛对阵马克·威廉姆斯。",
+            "reason": "中国小将首以种子身份参赛即进八强，大师赛席位前景改善。",
+            "source": "https://finance.sina.cn/2026-12-03/detail-inkavcqt0545474.d.html",
+            "sources": [
+              "https://finance.sina.cn/2026-12-03/detail-inkavcqt0545474.d.html",
+              "https://news.qq.com/rain/a/20261203A04SUA00"
+            ]
+          },
+          {
+            "no": "SPORT-09",
+            "title": "奥沙利文6-3罗伯逊，时隔三年重返英锦赛八强",
+            "event": "英锦赛16进8轮次，奥沙利文上半场三杆50+领先，下半场再轰79分与113分，以6-3战胜罗伯逊晋级八强。",
+            "reason": "八冠王状态回升，1/4决赛将迎战特鲁姆普与奥康纳之间胜者。",
+            "source": "https://news.qq.com/rain/a/20261203A04SUA00",
+            "sources": [
+              "https://news.qq.com/rain/a/20261203A04SUA00"
+            ]
+          },
+          {
+            "no": "SPORT-10",
+            "title": "森林狼113-104终结开拓者四连胜",
+            "event": "12月2日NBA常规赛，缺少爱德华兹的森林狼客场113-104击败开拓者，库明加20分7篮板，球队完成赛季对开拓者三杀。",
+            "reason": "残阵森林狼凭借二次进攻与均衡得分终结对手连胜。",
+            "source": "https://sports.sina.cn/2026-12-03/detail-inkaunsz0752900.d.html",
+            "sources": [
+              "https://sports.sina.cn/2026-12-03/detail-inkaunsz0752900.d.html"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "policy": {
+    "schema_version": 1,
+    "date": "2026-12-03",
+    "type": "policy",
+    "generated_at": "2026-12-03T09:11:22+08:00",
+    "title": "政策日报（2026-12-03）· news-digest 精选",
+    "summary": "news-digest 检索整理（2026-12-03），条目均附原文来源",
+    "sections": [
+      {
+        "key": "policy",
+        "label": "国内政策",
+        "items": [
+          {
+            "no": "POL-01",
+            "title": "中办、国办印发深入推进基础教育高质量发展的意见",
+            "event": "意见提出到2030年九年义务教育优质均衡水平显著提升、免费教育范围稳步扩大，全面实行中小学生每天一节体育课，严控学科类校外培训并加强学生人工智能素养教育。",
+            "reason": "基础教育改革覆盖体育、普高供给与AI素养，影响长期教育资源配置。",
+            "source": "https://epaper.gmw.cn/gmrb/html/content/202612/03/content_31935.html",
+            "sources": [
+              "https://epaper.gmw.cn/gmrb/html/content/202612/03/content_31935.html",
+              "https://www.cls.cn/detail/2551373"
+            ]
+          },
+          {
+            "no": "POL-02",
+            "title": "国务院国资委组建中国特种化工集团",
+            "event": "经国务院批准，中国特种化工集团有限公司组建，由国务院国资委履行出资人职责，监管央企增至101家；江南化工、北化股份拟划入。",
+            "reason": "央企专业化整合推进，特种化工产业格局迎调整。",
+            "source": "https://www.cls.cn/detail/2551346",
+            "sources": [
+              "https://www.cls.cn/detail/2551346",
+              "https://news.qq.com/rain/a/20261203A055VI00"
+            ]
+          },
+          {
+            "no": "POL-03",
+            "title": "九部门实施“人工智能+城市治理”行动",
+            "event": "住建部、发改委等九部门印发意见，提出到2030年建成一批标志性创新工程，打造自主可控的城市治理智能体，建设城市更新、工程监管等高质量数据集。",
+            "reason": "AI与城市治理融合进入政策落地阶段。",
+            "source": "https://www.cnfin.com/gs-lb/detail/20261203/4503679_1.html",
+            "sources": [
+              "https://www.cnfin.com/gs-lb/detail/20261203/4503679_1.html",
+              "https://www.cls.cn/detail/2551346"
+            ]
+          },
+          {
+            "no": "POL-04",
+            "title": "工信部公示人形机器人伦理强制国标计划",
+            "event": "工信部拟制定《人形机器人 伦理设计要求》，覆盖数据隐私、算法、人机交互与责任追溯，同期公示电气安全、机械安全等8项强制性国标，公示期12月3日至9日。",
+            "reason": "强制标准为研发、运营与回收环节划定统一底线。",
+            "source": "https://www.163.com/dy/article/LD7824HP0519DDQ2.html",
+            "sources": [
+              "https://www.163.com/dy/article/LD7824HP0519DDQ2.html",
+              "https://www.cnfin.com/gs-lb/detail/20261203/4503679_1.html"
+            ]
+          },
+          {
+            "no": "POL-05",
+            "title": "市场监管总局部署“十五五”反垄断执法",
+            "event": "市场监管总局表示将开展反垄断执法护企专项行动，查处平台企业算法共谋、链主企业挤压中小企业和医药领域控销断货等行为，并制定《垄断协议个人责任适用指引》。",
+            "reason": "平台与产业链反垄断执法趋于常态化、精细化。",
+            "source": "https://www.cnfin.com/gs-lb/detail/20261203/4503679_1.html",
+            "sources": [
+              "https://www.cnfin.com/gs-lb/detail/20261203/4503679_1.html",
+              "https://www.cls.cn/detail/2551346"
+            ]
+          },
+          {
+            "no": "POL-06",
+            "title": "国资委启动央企创新联合体升级行动",
+            "event": "国资委12月2日启动“十五五”中央企业创新联合体升级行动，新建第四批9个联合体，聚焦机器人、低空经济与量子科技等领域，面向2030年制定实施方案。",
+            "reason": "央企协同创新向未来产业集中，科研范式同步升级。",
+            "source": "https://www.163.com/dy/article/LD7824HP0519DDQ2.html",
+            "sources": [
+              "https://www.163.com/dy/article/LD7824HP0519DDQ2.html",
+              "https://news.qq.com/rain/a/20261203A0579R00"
+            ]
+          },
+          {
+            "no": "POL-07",
+            "title": "北京印发绿色低碳产业发展实施方案",
+            "event": "《北京市绿色低碳产业发展实施方案（2026—2030年）》提出推动固态电池、钠离子电池、液流电池等技术研发与示范，力争2030年绿色低碳产业总规模达万亿级。",
+            "reason": "地方产业政策明确新型储能与氢能发展路径。",
+            "source": "https://www.cls.cn/detail/2551357",
+            "sources": [
+              "https://www.cls.cn/detail/2551357",
+              "https://www.cnfin.com/gs-lb/detail/20261203/4503679_1.html"
+            ]
+          },
+          {
+            "no": "POL-08",
+            "title": "财政部12月9日在香港发行90亿元人民币国债",
+            "event": "财政部将于12月9日在香港发行2026年第六期人民币国债，发行规模90亿元。",
+            "reason": "离岸人民币主权债供给落地，支持香港离岸市场建设。",
+            "source": "https://news.qq.com/rain/a/20261203A055VI00",
+            "sources": [
+              "https://news.qq.com/rain/a/20261203A055VI00"
+            ]
+          },
+          {
+            "no": "POL-09",
+            "title": "锦江集团因涉嫌未按规定暂停证券交易被立案",
+            "event": "德力股份股东杭州锦江集团因涉嫌未按规定暂停证券交易被证监会立案调查。",
+            "reason": "证券交易合规监管持续强化。",
+            "source": "https://news.qq.com/rain/a/20261203A055VI00",
+            "sources": [
+              "https://news.qq.com/rain/a/20261203A055VI00"
+            ]
+          },
+          {
+            "no": "POL-10",
+            "title": "商务部12月3日召开例行新闻发布会",
+            "event": "商务部于12月3日下午3时举行新闻发布会，介绍近期商务领域重点工作并答记者问。",
+            "reason": "商务部例行发布会将披露近期流通与外贸政策进展。",
+            "source": "https://news.qq.com/rain/a/20261203A0603300",
+            "sources": [
+              "https://news.qq.com/rain/a/20261203A0603300"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
