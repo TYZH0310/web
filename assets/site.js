@@ -206,16 +206,35 @@
     });
   });
 
-  /* ---------- 天气：15 天预报以 5 天为窗口左右切换 ---------- */
-  var forecastDays = Array.prototype.slice.call(document.querySelectorAll('.forecast-day[data-idx]'));
-  if (forecastDays.length) {
+  /* ---------- 天气：点击城市名切换，15 天预报以 5 天为窗口翻页 ---------- */
+  var cityBtns = Array.prototype.slice.call(document.querySelectorAll('.weather-city-btn[data-city]'));
+  var cityPanels = Array.prototype.slice.call(document.querySelectorAll('.weather-city-panel[data-city]'));
+  function showCity(name) {
+    cityBtns.forEach(function (btn) {
+      var on = btn.getAttribute('data-city') === name;
+      btn.classList.toggle('active', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    cityPanels.forEach(function (panel) {
+      panel.hidden = panel.getAttribute('data-city') !== name;
+    });
+  }
+  cityBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      showCity(btn.getAttribute('data-city'));
+    });
+  });
+
+  cityPanels.forEach(function (panel) {
+    var days = Array.prototype.slice.call(panel.querySelectorAll('.forecast-day[data-idx]'));
+    if (!days.length) return;
     var winSize = 5;
-    var maxOffset = Math.max(0, forecastDays.length - winSize);
+    var maxOffset = Math.max(0, days.length - winSize);
     var offset = 0;
-    var rangeLabel = document.querySelector('.forecast-range');
-    var arrows = Array.prototype.slice.call(document.querySelectorAll('.weather-arrow[data-forecast-step]'));
+    var rangeLabel = panel.querySelector('.forecast-range');
+    var arrows = Array.prototype.slice.call(panel.querySelectorAll('.weather-arrow[data-forecast-step]'));
     function renderForecast() {
-      forecastDays.forEach(function (d, i) {
+      days.forEach(function (d, i) {
         d.hidden = i < offset || i >= offset + winSize;
       });
       arrows.forEach(function (btn) {
@@ -223,8 +242,8 @@
         btn.disabled = step < 0 ? offset <= 0 : offset >= maxOffset;
       });
       if (rangeLabel) {
-        var first = forecastDays[offset];
-        var last = forecastDays[Math.min(offset + winSize - 1, forecastDays.length - 1)];
+        var first = days[offset];
+        var last = days[Math.min(offset + winSize - 1, days.length - 1)];
         var fd = first ? (first.querySelector('.f-date') || {}).textContent : '';
         var ld = last ? (last.querySelector('.f-date') || {}).textContent : '';
         rangeLabel.textContent = fd && ld && fd !== ld ? fd + ' — ' + ld : (fd || '近 5 天');
@@ -238,7 +257,7 @@
       });
     });
     renderForecast();
-  }
+  });
 
   window.addEventListener('popstate', function () {
     select(fromUrl(), false);
