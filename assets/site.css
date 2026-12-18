@@ -42,13 +42,13 @@ a:hover { text-decoration: underline; }
 .layout { display: flex; align-items: flex-start; }
 .content-col { flex: 0 1 840px; min-width: 0; }
 .weather-col {
-  position: fixed; right: 24px; top: 510px;
-  width: 660px; height: 350px; z-index: 20;
+  position: absolute; right: 24px; top: 113px;
+  width: 660px; height: auto; z-index: 20;
 }
 .weather-panel {
   background: var(--surface); border: 1px solid var(--border);
   border-radius: 12px; box-shadow: var(--shadow); padding: 14px;
-  width: 100%; height: 100%; display: flex; flex-direction: column; overflow: hidden;
+  width: 100%; height: auto; display: flex; flex-direction: column; overflow: visible;
 }
 .weather-head {
   flex: 0 0 auto; text-align: right; padding-bottom: 6px;
@@ -66,7 +66,7 @@ a:hover { text-decoration: underline; }
 }
 .weather-city-btn:hover { border-color: var(--primary); color: var(--primary); }
 .weather-city-btn.active { background: var(--primary); border-color: var(--primary); color: #fff; }
-.weather-city-panel { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; }
+.weather-city-panel { flex: 0 0 auto; display: flex; flex-direction: column; }
 .weather-city-panel[hidden] { display: none; }
 .weather-today { flex: 0 0 auto; padding: 8px 0 6px; text-align: center; }
 .weather-date { font-size: 12px; color: var(--muted); }
@@ -76,11 +76,11 @@ a:hover { text-decoration: underline; }
 .weather-desc { font-size: 13px; color: #374151; }
 .weather-meta { font-size: 11.5px; color: var(--muted); margin-top: 4px; }
 .weather-forecast {
-  flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column;
+  flex: 0 0 auto; display: flex; flex-direction: column;
   border-top: 1px solid var(--border); padding-top: 8px;
 }
 .weather-subhead { flex: 0 0 auto; font-size: 12px; font-weight: 700; color: var(--primary-dark); margin-bottom: 6px; }
-.forecast-strip { flex: 1 1 auto; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; }
+.forecast-strip { flex: 0 0 auto; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; }
 .forecast-day {
   display: flex; flex-direction: column; align-items: center; gap: 2px;
   background: #f8fafc; border-radius: 8px; padding: 5px 2px; font-size: 10px;

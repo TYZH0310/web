@@ -230,7 +230,8 @@
     if (!days.length) return;
     var winSize = 5;
     var maxOffset = Math.max(0, days.length - winSize);
-    var offset = 0;
+    /* 默认从第 6 天开始，让「当日」（第 8 项）落在首屏 5 天窗口内 */
+    var offset = Math.max(0, Math.min(maxOffset, 5));
     var rangeLabel = panel.querySelector('.forecast-range');
     var arrows = Array.prototype.slice.call(panel.querySelectorAll('.weather-arrow[data-forecast-step]'));
     function renderForecast() {
