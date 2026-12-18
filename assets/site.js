@@ -265,7 +265,9 @@
   if (calDays.length) {
     var calWin = 5;
     var calMax = Math.max(0, calDays.length - calWin);
-    var calOffset = Math.max(0, Math.min(calMax, 13));
+    var todayIdx = calDays.findIndex(function (d) { return d.classList.contains('is-today'); });
+    if (todayIdx < 0) todayIdx = Math.floor(calDays.length / 2);
+    var calOffset = Math.max(0, Math.min(calMax, todayIdx - 2));
     var calRange = document.querySelector('.calendar-range');
     var calArrows = Array.prototype.slice.call(document.querySelectorAll('.weather-arrow[data-calendar-step]'));
     function renderCalendar() {
@@ -292,6 +294,13 @@
       });
     });
     renderCalendar();
+    var todayBtn = document.querySelector('.calendar-today-btn');
+    if (todayBtn) {
+      todayBtn.addEventListener('click', function () {
+        calOffset = Math.max(0, Math.min(calMax, todayIdx - 2));
+        renderCalendar();
+      });
+    }
   }
 
   window.addEventListener('popstate', function () {

@@ -123,7 +123,14 @@ a:hover { text-decoration: underline; }
 .calendar-meta b { color: var(--primary-dark); }
 .calendar-holiday { margin-top: 6px; font-size: 12px; color: #b45309; }
 .calendar-forecast { padding-top: 10px; }
-.calendar-subhead { font-size: 12px; font-weight: 700; color: var(--primary-dark); margin-bottom: 8px; }
+.calendar-subhead { display: flex; justify-content: flex-end; margin-bottom: 8px; }
+.calendar-today-btn {
+  appearance: none; -webkit-appearance: none;
+  border: 1px solid var(--border); background: #fff; color: var(--primary);
+  border-radius: 999px; padding: 3px 12px; font-size: 12px; font-family: inherit;
+  cursor: pointer;
+}
+.calendar-today-btn:hover { background: #eef2ff; border-color: var(--primary); }
 .calendar-strip { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; }
 .calendar-strip .cal-day {
   display: flex; flex-direction: column; align-items: center; gap: 2px;
