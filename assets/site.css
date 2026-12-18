@@ -38,6 +38,51 @@ a { color: var(--primary); text-decoration: none; }
 a:hover { text-decoration: underline; }
 .wrap { width: min(1160px, calc(100% - 40px)); margin: 0 auto; }
 
+/* 正文 + 右侧固定天气栏 */
+.layout { display: flex; align-items: flex-start; gap: 24px; }
+.content-col { flex: 1 1 auto; min-width: 0; }
+.weather-col { flex: 0 0 286px; position: sticky; top: 16px; }
+.weather-panel {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 12px; box-shadow: var(--shadow); padding: 16px;
+}
+.weather-head {
+  display: flex; align-items: baseline; justify-content: space-between;
+  gap: 8px; padding-bottom: 10px; border-bottom: 1px solid var(--border);
+  font-size: 14px;
+}
+.weather-head span { font-size: 11px; color: var(--muted); }
+.weather-today { padding: 14px 0 12px; text-align: center; }
+.weather-date { font-size: 12px; color: var(--muted); }
+.weather-main { display: flex; align-items: center; justify-content: center; gap: 8px; margin: 6px 0 2px; }
+.weather-icon { font-size: 34px; line-height: 1; }
+.weather-temp { font-size: 30px; font-weight: 700; color: #0f172a; }
+.weather-desc { font-size: 13px; color: #374151; }
+.weather-meta { font-size: 11.5px; color: var(--muted); margin-top: 4px; }
+.weather-forecast { border-top: 1px solid var(--border); padding-top: 12px; }
+.weather-subhead { font-size: 12px; font-weight: 700; color: var(--primary-dark); margin-bottom: 8px; }
+.forecast-strip { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; }
+.forecast-day {
+  display: flex; flex-direction: column; align-items: center; gap: 2px;
+  background: #f8fafc; border-radius: 8px; padding: 7px 2px; font-size: 10.5px;
+  min-width: 0;
+}
+.forecast-day[hidden] { display: none; }
+.f-date { color: var(--muted); white-space: nowrap; }
+.f-icon { font-size: 17px; line-height: 1.1; }
+.f-weather { color: #374151; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+.f-temp { color: #0f172a; font-weight: 600; white-space: nowrap; }
+.forecast-nav { display: flex; align-items: center; justify-content: space-between; margin-top: 8px; }
+.forecast-range { font-size: 11px; color: var(--muted); }
+.weather-arrow {
+  appearance: none; -webkit-appearance: none;
+  border: 0; background: #eef2ff; color: var(--primary);
+  border-radius: 6px; cursor: pointer; font-size: 16px; line-height: 1;
+  padding: 4px 10px;
+}
+.weather-arrow:hover { background: #dbeafe; }
+.weather-arrow:disabled { opacity: .35; cursor: default; }
+
 /* 顶栏 */
 .site-header {
   background: linear-gradient(135deg, var(--primary-dark), var(--primary));
@@ -122,6 +167,7 @@ a:hover { text-decoration: underline; }
 }
 .col-head h2 { margin: 0; font-size: 20px; color: #0f172a; }
 .col-head .count { color: var(--muted); font-size: 13px; }
+.col-count { color: var(--muted); font-size: 13px; padding: 0 2px 10px; }
 /* 半导体内容限制阅读宽度，避免宽屏下卡片被拉得过长 */
 .pane .filters, .pane .sec { max-width: 900px; }
 
@@ -203,6 +249,10 @@ a:hover { text-decoration: underline; }
 .site-footer p { margin: 3px 0; font-size: 12.5px; color: var(--muted); }
 
 /* 响应式 */
+@media (max-width: 960px) {
+  .layout { flex-direction: column; }
+  .weather-col { flex: 1 1 auto; width: 100%; position: static; }
+}
 @media (max-width: 600px) {
   .wrap { width: min(100% - 24px, 1160px); }
   .header-inner { min-height: 54px; }

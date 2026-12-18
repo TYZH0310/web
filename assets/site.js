@@ -206,6 +206,40 @@
     });
   });
 
+  /* ---------- 天气：15 天预报以 5 天为窗口左右切换 ---------- */
+  var forecastDays = Array.prototype.slice.call(document.querySelectorAll('.forecast-day[data-idx]'));
+  if (forecastDays.length) {
+    var winSize = 5;
+    var maxOffset = Math.max(0, forecastDays.length - winSize);
+    var offset = 0;
+    var rangeLabel = document.querySelector('.forecast-range');
+    var arrows = Array.prototype.slice.call(document.querySelectorAll('.weather-arrow[data-forecast-step]'));
+    function renderForecast() {
+      forecastDays.forEach(function (d, i) {
+        d.hidden = i < offset || i >= offset + winSize;
+      });
+      arrows.forEach(function (btn) {
+        var step = parseInt(btn.getAttribute('data-forecast-step'), 10);
+        btn.disabled = step < 0 ? offset <= 0 : offset >= maxOffset;
+      });
+      if (rangeLabel) {
+        var first = forecastDays[offset];
+        var last = forecastDays[Math.min(offset + winSize - 1, forecastDays.length - 1)];
+        var fd = first ? (first.querySelector('.f-date') || {}).textContent : '';
+        var ld = last ? (last.querySelector('.f-date') || {}).textContent : '';
+        rangeLabel.textContent = fd && ld && fd !== ld ? fd + ' — ' + ld : (fd || '近 5 天');
+      }
+    }
+    arrows.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var step = parseInt(btn.getAttribute('data-forecast-step'), 10) || 0;
+        offset = Math.max(0, Math.min(maxOffset, offset + step));
+        renderForecast();
+      });
+    });
+    renderForecast();
+  }
+
   window.addEventListener('popstate', function () {
     select(fromUrl(), false);
   });
