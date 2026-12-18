@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-18",
+  "updated_at": "2026-12-18T11:49:25+08:00",
+  "source": "chinese-days (https://github.com/vsme/chinese-days) + 本地日期计算",
+  "today": {
+    "date": "2026-12-18",
+    "weekday": "星期五",
+    "lunar": "冬月初十",
+    "ganzhi": "丙午年 庚子月 丙寅日",
+    "zodiac": "马",
+    "week": 51,
+    "day_of_year": 352,
+    "days_left": 13,
+    "holiday": "",
+    "type": "工作日"
+  },
+  "days": [
+    {
+      "date": "2026-12-03",
+      "weekday": "周四",
+      "label": "",
+      "holiday": false,
+      "type": "工作日"
+    },
+    {
+      "date": "2026-12-04",
+      "weekday": "周五",
+      "label": "",
+      "holiday": false,
+      "type": "工作日"
+    },
+    {
+      "date": "2026-12-05",
+      "weekday": "周六",
+      "label": "周末",
+      "holiday": false,
+      "type": "周末"
+    },
+    {
+      "date": "2026-12-06",
+      "weekday": "周日",
+      "label": "周末",
+      "holiday": false,
+      "type": "周末"
+    },
+    {
+      "date": "2026-12-07",
+      "weekday": "周一",
+      "label": "",
+      "holiday": false,
+      "type": "工作日"
+    },
+    {
+      "date": "2026-12-08",
+      "weekday": "周二",
+      "label": "",
+      "holiday": false,
+      "type": "工作日"
+    },
+    {
+      "date": "2026-12-09",
+      "weekday": "周三",
+      "label": "",
+      "holiday": false,
+      "type": "工作日"
+    },
+    {
+      "date": "2026-12-10",
+      "weekday": "周四",
+      "label": "",
+      "holiday": false,
+      "type": "工作日"
+    },
+    {
+      "date": "2026-12-11",
+      "weekday": "周五",
+      "label": "",
+      "holiday": false,
+      "type": "工作日"
+    },
+    {
+      "date": "2026-12-12",
+      "weekday": "周六",
+      "label": "周末",
+      "holiday": false,
+      "type": "周末"
+    },
+    {
+      "date": "2026-12-13",
+      "weekday": "周日",
+      "label": "周末",
+      "holiday": false,
+      "type": "周末"
+    },
+    {
+      "date": "2026-12-14",
+      "weekday": "周一",
+      "label": "",
+      "holiday": false,
+      "type": "工作日"
+    },
+    {
+      "date": "2026-12-15",
+      "weekday": "周二",
+      "label": "",
+      "holiday": false,
+      "type": "工作日"
+    },
+    {
+      "date": "2026-12-16",
+      "weekday": "周三",
+      "label": "",
+      "holiday": false,
+      "type": "工作日"
+    },
+    {
+      "date": "2026-12-17",
+      "weekday": "周四",
+      "label": "",
+      "holiday": false,
+      "type": "工作日"
+    },
+    {
+      "date": "2026-12-18",
+      "weekday": "周五",
+      "label": "",
+      "holiday": false,
+      "type": "工作日"
+    },
+    {
+      "date": "2026-12-19",
+      "weekday": "周六",
+      "label": "周末",
+      "holiday": false,
+      "type": "周末"
+    },
+    {
+      "date": "2026-12-20",
+      "weekday": "周日",
+      "label": "周末",
+      "holiday": false,
+      "type": "周末"
+    },
+    {
+      "date": "2026-12-21",
+      "weekday": "周一",
+      "label": "",
+      "holiday": false,
+      "type": "工作日"
+    },
+    {
+      "date": "2026-12-22",
+      "weekday": "周二",
+      "label": "",
+      "holiday": false,
+      "type": "工作日"
+    },
+    {
+      "date": "2026-12-23",
+      "weekday": "周三",
+      "label": "",
+      "holiday": false,
+      "type": "工作日"
+    },
+    {
+      "date": "2026-12-24",
+      "weekday": "周四",
+      "label": "",
+      "holiday": false,
+      "type": "工作日"
+    },
+    {
+      "date": "2026-12-25",
+      "weekday": "周五",
+      "label": "",
+      "holiday": false,
+      "type": "工作日"
+    },
+    {
+      "date": "2026-12-26",
+      "weekday": "周六",
+      "label": "周末",
+      "holiday": false,
+      "type": "周末"
+    },
+    {
+      "date": "2026-12-27",
+      "weekday": "周日",
+      "label": "周末",
+      "holiday": false,
+      "type": "周末"
+    },
+    {
+      "date": "2026-12-28",
+      "weekday": "周一",
+      "label": "",
+      "holiday": false,
+      "type": "工作日"
+    },
+    {
+      "date": "2026-12-29",
+      "weekday": "周二",
+      "label": "",
+      "holiday": false,
+      "type": "工作日"
+    },
+    {
+      "date": "2026-12-30",
+      "weekday": "周三",
+      "label": "",
+      "holiday": false,
+      "type": "工作日"
+    },
+    {
+      "date": "2026-12-31",
+      "weekday": "周四",
+      "label": "",
+      "holiday": false,
+      "type": "工作日"
+    },
+    {
+      "date": "2027-01-01",
+      "weekday": "周五",
+      "label": "元旦",
+      "holiday": true,
+      "type": "法定假日"
+    },
+    {
+      "date": "2027-01-02",
+      "weekday": "周六",
+      "label": "元旦",
+      "holiday": true,
+      "type": "法定假日"
+    }
+  ]
+}

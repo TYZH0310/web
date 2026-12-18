@@ -41,10 +41,12 @@ a:hover { text-decoration: underline; }
 /* 正文 + 右侧固定天气栏 */
 .layout { display: flex; align-items: flex-start; }
 .content-col { flex: 0 1 840px; min-width: 0; }
-.weather-col {
+.side-col {
   position: absolute; right: 24px; top: 113px;
-  width: 660px; height: auto; z-index: 20;
+  width: 660px; z-index: 20;
+  display: flex; flex-direction: column; gap: 12px;
 }
+.weather-col, .calendar-col { position: static; width: 100%; height: auto; }
 .weather-panel {
   background: var(--surface); border: 1px solid var(--border);
   border-radius: 12px; box-shadow: var(--shadow); padding: 14px;
@@ -101,6 +103,41 @@ a:hover { text-decoration: underline; }
 }
 .weather-arrow:hover { background: #dbeafe; }
 .weather-arrow:disabled { opacity: .35; cursor: default; }
+
+/* 日历面板（位于天气下方，宽度一致） */
+.calendar-panel {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 12px; box-shadow: var(--shadow); padding: 14px;
+  width: 100%; height: auto;
+}
+.calendar-head {
+  display: flex; align-items: baseline; justify-content: space-between;
+  padding-bottom: 8px; border-bottom: 1px solid var(--border);
+}
+.calendar-head strong { font-size: 14px; }
+.calendar-head span { font-size: 11px; color: var(--muted); }
+.calendar-today { padding: 10px 0 12px; text-align: center; border-bottom: 1px solid var(--border); }
+.calendar-date { font-size: 18px; font-weight: 700; color: #0f172a; }
+.calendar-week { font-size: 13px; color: var(--primary); margin-top: 2px; }
+.calendar-meta { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 14px; margin-top: 8px; font-size: 12px; color: #374151; }
+.calendar-meta b { color: var(--primary-dark); }
+.calendar-holiday { margin-top: 6px; font-size: 12px; color: #b45309; }
+.calendar-forecast { padding-top: 10px; }
+.calendar-subhead { font-size: 12px; font-weight: 700; color: var(--primary-dark); margin-bottom: 8px; }
+.calendar-strip { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; }
+.calendar-strip .cal-day {
+  display: flex; flex-direction: column; align-items: center; gap: 2px;
+  background: #f8fafc; border-radius: 8px; padding: 6px 2px; font-size: 10.5px;
+  min-width: 0;
+}
+.calendar-strip .cal-day[hidden] { display: none; }
+.calendar-strip .cal-day.is-today { background: #eef2ff; box-shadow: inset 0 0 0 1px var(--primary); }
+.cal-date { color: var(--muted); white-space: nowrap; }
+.cal-week { font-size: 11px; color: #0f172a; font-weight: 700; }
+.cal-label { color: #374151; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+.cal-label.holiday { color: #b45309; font-weight: 700; }
+.calendar-nav { display: flex; align-items: center; justify-content: space-between; margin-top: 8px; }
+.calendar-range { font-size: 11px; color: var(--muted); }
 
 /* 顶栏 */
 .site-header {
@@ -270,7 +307,7 @@ a:hover { text-decoration: underline; }
 /* 响应式 */
 @media (max-width: 960px) {
   .layout { flex-direction: column; }
-  .weather-col { flex: 1 1 auto; width: 100%; position: static; }
+  .side-col { position: static; width: 100%; }
 }
 @media (max-width: 600px) {
   .wrap { width: min(100% - 24px, 1160px); }

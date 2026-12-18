@@ -260,6 +260,40 @@
     renderForecast();
   });
 
+  /* ---------- 日历：当日前后 15 天，以 5 天为窗口左右翻页 ---------- */
+  var calDays = Array.prototype.slice.call(document.querySelectorAll('.calendar-strip .cal-day[data-idx]'));
+  if (calDays.length) {
+    var calWin = 5;
+    var calMax = Math.max(0, calDays.length - calWin);
+    var calOffset = Math.max(0, Math.min(calMax, 13));
+    var calRange = document.querySelector('.calendar-range');
+    var calArrows = Array.prototype.slice.call(document.querySelectorAll('.weather-arrow[data-calendar-step]'));
+    function renderCalendar() {
+      calDays.forEach(function (d, i) {
+        d.hidden = i < calOffset || i >= calOffset + calWin;
+      });
+      calArrows.forEach(function (btn) {
+        var step = parseInt(btn.getAttribute('data-calendar-step'), 10);
+        btn.disabled = step < 0 ? calOffset <= 0 : calOffset >= calMax;
+      });
+      if (calRange) {
+        var first = calDays[calOffset];
+        var last = calDays[Math.min(calOffset + calWin - 1, calDays.length - 1)];
+        var fd = first ? (first.querySelector('.cal-date') || {}).textContent : '';
+        var ld = last ? (last.querySelector('.cal-date') || {}).textContent : '';
+        calRange.textContent = fd && ld && fd !== ld ? fd + ' — ' + ld : (fd || '近 5 天');
+      }
+    }
+    calArrows.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var step = parseInt(btn.getAttribute('data-calendar-step'), 10) || 0;
+        calOffset = Math.max(0, Math.min(calMax, calOffset + step));
+        renderCalendar();
+      });
+    });
+    renderCalendar();
+  }
+
   window.addEventListener('popstate', function () {
     select(fromUrl(), false);
   });
