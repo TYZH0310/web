@@ -43,7 +43,7 @@ a:hover { text-decoration: underline; }
 .content-col { flex: 0 1 840px; min-width: 0; }
 .side-col {
   /* 宽为原 660px 的 70%（462px），水平中心与原位置一致（right: 24 + (660-462)/2 = 123），顶部与筛选栏行齐平 */
-  position: absolute; right: 123px; top: 406px;
+  position: absolute; right: 123px; top: 404px;
   width: 462px; z-index: 20;
   display: flex; flex-direction: column; gap: 12px;
 }
