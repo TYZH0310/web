@@ -82,7 +82,10 @@ a:hover { text-decoration: underline; }
   flex: 0 0 auto; display: flex; flex-direction: column;
   border-top: 1px solid var(--border); padding-top: 8px;
 }
-.weather-subhead { flex: 0 0 auto; font-size: 12px; font-weight: 700; color: var(--primary-dark); margin-bottom: 6px; }
+.weather-subhead {
+  flex: 0 0 auto; display: flex; align-items: center; justify-content: space-between;
+  font-size: 12px; font-weight: 700; color: var(--primary-dark); margin-bottom: 6px;
+}
 .forecast-strip { flex: 0 0 auto; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; }
 .forecast-day {
   display: flex; flex-direction: column; align-items: center; gap: 2px;
@@ -90,6 +93,7 @@ a:hover { text-decoration: underline; }
   min-width: 0;
 }
 .forecast-day[hidden] { display: none; }
+.forecast-strip .forecast-day.is-today { background: #eef2ff; box-shadow: inset 0 0 0 1px var(--primary); }
 .f-date { color: var(--muted); white-space: nowrap; }
 .f-icon { font-size: 17px; line-height: 1.1; }
 .f-weather { color: #374151; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
@@ -125,13 +129,13 @@ a:hover { text-decoration: underline; }
 .calendar-holiday { margin-top: 6px; font-size: 12px; color: #b45309; }
 .calendar-forecast { padding-top: 10px; }
 .calendar-subhead { display: flex; justify-content: flex-end; margin-bottom: 8px; }
-.calendar-today-btn {
+.calendar-today-btn, .weather-today-btn {
   appearance: none; -webkit-appearance: none;
   border: 1px solid var(--border); background: #fff; color: var(--primary);
   border-radius: 999px; padding: 3px 12px; font-size: 12px; font-family: inherit;
   cursor: pointer;
 }
-.calendar-today-btn:hover { background: #eef2ff; border-color: var(--primary); }
+.calendar-today-btn:hover, .weather-today-btn:hover { background: #eef2ff; border-color: var(--primary); }
 .calendar-strip { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; }
 .calendar-strip .cal-day {
   display: flex; flex-direction: column; align-items: center; gap: 2px;

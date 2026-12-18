@@ -230,8 +230,11 @@
     if (!days.length) return;
     var winSize = 5;
     var maxOffset = Math.max(0, days.length - winSize);
-    /* 默认从第 6 天开始，让「当日」（第 8 项）落在首屏 5 天窗口内 */
-    var offset = Math.max(0, Math.min(maxOffset, 5));
+    var todayIdx = days.findIndex(function (d) { return d.classList.contains('is-today'); });
+    /* 默认让「当日」（is-today）落在 5 天窗口中间，与日历一致 */
+    var defaultOffset = todayIdx >= 0 ? Math.max(0, Math.min(maxOffset, todayIdx - 2))
+                                      : Math.max(0, Math.min(maxOffset, 5));
+    var offset = defaultOffset;
     var rangeLabel = panel.querySelector('.forecast-range');
     var arrows = Array.prototype.slice.call(panel.querySelectorAll('.weather-arrow[data-forecast-step]'));
     function renderForecast() {
@@ -257,6 +260,13 @@
         renderForecast();
       });
     });
+    var weatherTodayBtn = panel.querySelector('.weather-today-btn');
+    if (weatherTodayBtn) {
+      weatherTodayBtn.addEventListener('click', function () {
+        offset = defaultOffset;
+        renderForecast();
+      });
+    }
     renderForecast();
   });
 
