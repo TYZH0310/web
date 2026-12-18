@@ -2,9 +2,48 @@
 (function () {
   'use strict';
 
+  var tabbarInner = document.querySelector('.tabbar-inner');
+  var panesHost = document.querySelector('.tabs-panels');
   var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab[data-pane-target]'));
   var panes = Array.prototype.slice.call(document.querySelectorAll('.pane[data-pane]'));
   if (!tabs.length || !panes.length) return;
+
+  /* ---------- 手动排序：拖动标签后写入 localStorage，刷新后保留 ---------- */
+  var ORDER_KEY = 'daily-news-tab-order-v1';
+
+  function keyOf(el) { return el.getAttribute('data-pane-target') || el.getAttribute('data-pane'); }
+  function refreshLists() {
+    tabs = Array.prototype.slice.call(document.querySelectorAll('.tab[data-pane-target]'));
+    panes = Array.prototype.slice.call(document.querySelectorAll('.pane[data-pane]'));
+  }
+  function applyOrder(keys) {
+    if (!tabbarInner || !panesHost || !Array.isArray(keys) || !keys.length) return;
+    var tabByKey = {}, paneByKey = {};
+    tabs.forEach(function (t) { tabByKey[keyOf(t)] = t; });
+    panes.forEach(function (p) { paneByKey[keyOf(p)] = p; });
+    var used = {};
+    function place(k) {
+      if (!k || used[k] || !tabByKey[k]) return;
+      tabbarInner.appendChild(tabByKey[k]);
+      if (paneByKey[k]) panesHost.appendChild(paneByKey[k]);
+      used[k] = true;
+    }
+    keys.forEach(place);
+    tabs.forEach(function (t) { place(keyOf(t)); });
+    refreshLists();
+  }
+  function loadOrder() {
+    try {
+      var raw = window.localStorage.getItem(ORDER_KEY);
+      return raw ? JSON.parse(raw) : null;
+    } catch (e) { return null; }
+  }
+  function saveOrder() {
+    try {
+      window.localStorage.setItem(ORDER_KEY, JSON.stringify(tabs.map(keyOf)));
+    } catch (e) { /* 隐私模式下忽略 */ }
+  }
+  applyOrder(loadOrder());
 
   var defaultTab = tabs[0].getAttribute('data-pane-target');
 
@@ -92,6 +131,78 @@
   tabs.forEach(function (t) {
     t.addEventListener('click', function () {
       select(t.getAttribute('data-pane-target'), true);
+    });
+  });
+
+  /* ---------- 左右箭头：循环切换当前栏目并滚动到可见位置 ---------- */
+  function stepTab(step) {
+    if (!tabs.length) return;
+    var i = 0;
+    tabs.forEach(function (t, idx) { if (t.classList.contains('active')) i = idx; });
+    var target = tabs[(i + step + tabs.length) % tabs.length];
+    select(target.getAttribute('data-pane-target'), true);
+    if (target.scrollIntoView) {
+      target.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+    }
+  }
+  document.querySelectorAll('.tab-arrow[data-tab-step]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var step = parseInt(btn.getAttribute('data-tab-step'), 10) || 0;
+      stepTab(step);
+    });
+  });
+
+  /* ---------- 拖动排序：HTML5 DnD（鼠标），同步面板顺序并持久化 ---------- */
+  var dragging = null;
+  function clearDropHints() {
+    tabs.forEach(function (t) { t.classList.remove('drop-before', 'drop-after'); });
+  }
+  function paneFor(tab) {
+    var key = keyOf(tab);
+    for (var i = 0; i < panes.length; i++) {
+      if (keyOf(panes[i]) === key) return panes[i];
+    }
+    return null;
+  }
+  tabs.forEach(function (t) {
+    t.draggable = true;
+    t.setAttribute('title', '按住拖动可调整栏目顺序');
+    t.addEventListener('dragstart', function (e) {
+      dragging = t;
+      t.classList.add('dragging');
+      e.dataTransfer.effectAllowed = 'move';
+      try { e.dataTransfer.setData('text/plain', keyOf(t)); } catch (err) {}
+    });
+    t.addEventListener('dragover', function (e) {
+      if (!dragging || dragging === t) return;
+      e.preventDefault();
+      var rect = t.getBoundingClientRect();
+      var after = e.clientX > rect.left + rect.width / 2;
+      clearDropHints();
+      t.classList.add(after ? 'drop-after' : 'drop-before');
+    });
+    t.addEventListener('dragleave', function () { clearDropHints(); });
+    t.addEventListener('drop', function (e) {
+      if (!dragging || dragging === t) return;
+      e.preventDefault();
+      var rect = t.getBoundingClientRect();
+      var after = e.clientX > rect.left + rect.width / 2;
+      var movingPane = paneFor(dragging);
+      var targetPane = paneFor(t);
+      tabbarInner.insertBefore(dragging, after ? t.nextSibling : t);
+      if (movingPane && panesHost && targetPane) {
+        panesHost.insertBefore(movingPane, after ? targetPane.nextSibling : targetPane);
+      }
+      clearDropHints();
+      dragging.classList.remove('dragging');
+      dragging = null;
+      refreshLists();
+      saveOrder();
+    });
+    t.addEventListener('dragend', function () {
+      if (dragging) dragging.classList.remove('dragging');
+      clearDropHints();
+      dragging = null;
     });
   });
 

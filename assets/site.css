@@ -58,10 +58,26 @@ a:hover { text-decoration: underline; }
   background: var(--surface);
   border-bottom: 1px solid var(--border);
 }
+.tabbar-shell { display: flex; align-items: center; gap: 4px; }
 .tabbar-inner {
+  flex: 1 1 auto; min-width: 0;
   display: flex; gap: 6px;
   overflow-x: auto; -webkit-overflow-scrolling: touch;
+  scroll-behavior: smooth;
+  scrollbar-width: none; -ms-overflow-style: none;
 }
+.tabbar-inner::-webkit-scrollbar { display: none; }
+.tab-arrow {
+  appearance: none; -webkit-appearance: none;
+  flex: 0 0 auto;
+  border: 0; background: transparent; cursor: pointer;
+  color: var(--muted); font-family: inherit;
+  font-size: 22px; line-height: 1;
+  padding: 10px 8px; border-radius: 6px;
+  user-select: none; -webkit-user-select: none;
+}
+.tab-arrow:hover { color: var(--primary); background: #eef2ff; }
+.tab-arrow:focus-visible { outline: 2px solid var(--primary); outline-offset: -2px; }
 .tab {
   appearance: none; -webkit-appearance: none;
   border: 0; background: transparent; cursor: pointer;
@@ -69,10 +85,15 @@ a:hover { text-decoration: underline; }
   color: var(--muted); white-space: nowrap;
   padding: 14px 18px 12px; margin-bottom: -1px;
   border-bottom: 3px solid transparent;
+  user-select: none; -webkit-user-select: none;
 }
 .tab:hover { color: var(--primary); }
 .tab.active { color: var(--primary); border-bottom-color: var(--primary); }
 .tab:focus-visible { outline: 2px solid var(--primary); outline-offset: -4px; border-radius: 4px; }
+.tab[draggable="true"] { cursor: grab; }
+.tab.dragging { opacity: .45; }
+.tab.drop-before { box-shadow: inset 3px 0 0 var(--primary); }
+.tab.drop-after { box-shadow: inset -3px 0 0 var(--primary); }
 
 /* 页头 */
 .page-head { padding: 30px 0 22px; }
