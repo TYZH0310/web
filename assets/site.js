@@ -243,6 +243,91 @@
     return found;
   }
 
+  /* ---------- 红框详情：把日历当日详情、天气当日概况换成真实日期 ---------- */
+  var CAL_LOOKUP = window.__CALENDAR_LOOKUP__ || { byDate: {}, today: {} };
+  var WX_LOOKUP = window.__WEATHER_LOOKUP__ || {};
+  function dateDiff(a, b) {
+    var ta = Date.parse(a + 'T00:00:00Z'), tb = Date.parse(b + 'T00:00:00Z');
+    return isNaN(ta) || isNaN(tb) ? 0 : Math.round((tb - ta) / 86400000);
+  }
+  var GAN = ['甲', '乙', '丙', '丁', '戊', '己', '庚', '辛', '壬', '癸'];
+  var ZHI = ['子', '丑', '寅', '卯', '辰', '巳', '午', '未', '申', '酉', '戌', '亥'];
+  function ganziAt(idx) { idx = ((idx % 60) + 60) % 60; return GAN[idx % 10] + ZHI[idx % 12]; }
+  var WEEK_FULL = {
+    '周一': '星期一', '周二': '星期二', '周三': '星期三', '周四': '星期四',
+    '周五': '星期五', '周六': '星期六', '周日': '星期日',
+  };
+
+  /* 日历当日详情（红框） */
+  (function updateCalendarToday() {
+    var box = document.querySelector('.calendar-today');
+    if (!box) return;
+    var base = CAL_LOOKUP.today || {};
+    var info = (CAL_LOOKUP.byDate || {})[realToday];
+    if (!info && !base.date) return;
+    var diff = base.date ? dateDiff(base.date, realToday) : 0;
+    var dateEl = box.querySelector('.calendar-date');
+    var weekEl = box.querySelector('.calendar-week');
+    if (dateEl) dateEl.textContent = realToday;
+    if (weekEl) weekEl.textContent = WEEK_FULL[info.weekday] || info.weekday || base.weekday || '';
+    var spans = box.querySelectorAll('.calendar-meta span');
+    function setB(i, v) { var b = spans[i] && spans[i].querySelector('b'); if (b) b.textContent = v; }
+    setB(0, info.lunar || base.lunar || '—');
+    /* 干支：以基准日干支推进 diff 天（年/月干支在数日内不变，日干支按 60 甲子推进） */
+    var parts = (base.ganzhi || '').split(' ');
+    var raw = (parts[2] || '').replace('日', '');
+    var gi = GAN.indexOf(raw.charAt(0)), zi = ZHI.indexOf(raw.charAt(1));
+    var idx = -1;
+    for (var i = 0; i < 60; i++) { if (i % 10 === gi && i % 12 === zi) { idx = i; break; } }
+    var newDayGZ = idx >= 0 ? ganziAt(idx + diff) : raw;
+    setB(1, (parts[0] ? parts[0] + ' ' : '') + (parts[1] ? parts[1] + ' ' : '') + newDayGZ + '日');
+    setB(2, base.zodiac || '—');
+    setB(3, '第 ' + ((Number(base.day_of_year) || 0) + diff) + ' 天');
+    setB(4, ((Number(base.days_left) || 0) - diff) + ' 天');
+    var holidayEl = box.querySelector('.calendar-holiday');
+    if (holidayEl) {
+      var t = info.type || base.type || '';
+      holidayEl.textContent = info.holiday ? (t + ' · ' + info.holiday) : t;
+    }
+  })();
+
+  function findForecastCard(panel, date) {
+    var cards = panel.querySelectorAll('.forecast-day[data-idx]');
+    for (var i = 0; i < cards.length; i++) {
+      var el = cards[i].querySelector('.f-date');
+      if (el && el.textContent.trim() === date) return cards[i];
+    }
+    return null;
+  }
+
+  /* 天气当日概况（红框）：按城市 + 真实日期取详情；当日有观测显示完整，预报日显示区间 */
+  cityPanels.forEach(function (panel) {
+    var box = panel.querySelector('.weather-today');
+    if (!box) return;
+    var city = panel.getAttribute('data-city');
+    var d = (WX_LOOKUP[city] || {})[realToday];
+    if (!d) return; /* 真实日期不在数据内，保留构建值 */
+    var dateEl = box.querySelector('.weather-date');
+    var iconEl = box.querySelector('.weather-icon');
+    var tempEl = box.querySelector('.weather-temp');
+    var descEl = box.querySelector('.weather-desc');
+    var metaEl = box.querySelector('.weather-meta');
+    if (dateEl) dateEl.textContent = realToday;
+    var card = findForecastCard(panel, realToday);
+    if (d.temp != null) {
+      if (iconEl) iconEl.textContent = card ? (card.querySelector('.f-icon') || {}).textContent : iconEl.textContent;
+      if (tempEl) tempEl.textContent = d.temp + '°';
+      if (descEl) descEl.textContent = (card ? (card.querySelector('.f-weather') || {}).textContent : '') + ' · 体感 ' + d.feels_like + '°';
+      if (metaEl) metaEl.textContent = '湿度 ' + d.humidity + '% · 风速 ' + d.wind + ' km/h';
+    } else {
+      if (iconEl) iconEl.textContent = card ? (card.querySelector('.f-icon') || {}).textContent : '🌡️';
+      if (tempEl) tempEl.textContent = (d.tmin != null ? d.tmin + '° / ' + d.tmax + '°'
+                                        : (card ? (card.querySelector('.f-temp') || {}).textContent : '—'));
+      if (descEl) descEl.textContent = card ? (card.querySelector('.f-weather') || {}).textContent : '当日预报';
+      if (metaEl) metaEl.textContent = '当日预报';
+    }
+  });
+
   cityPanels.forEach(function (panel) {
     var days = Array.prototype.slice.call(panel.querySelectorAll('.forecast-day[data-idx]'));
     if (!days.length) return;
