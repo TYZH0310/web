@@ -1,26 +1,20 @@
 {
-  "date": "2026-12-21",
-  "updated_at": "2026-12-21T23:38:00+08:00",
+  "date": "2026-12-22",
+  "updated_at": "2026-12-22T23:34:00+08:00",
   "source": "Open-Meteo (https://open-meteo.com/)",
   "cities": [
     {
       "name": "成都",
       "region": "四川省成都市",
       "current": {
-        "date": "2026-12-21",
-        "code": 2,
+        "date": "2026-12-22",
+        "code": 0,
         "temp": 4.2,
-        "feels_like": 1.1,
-        "humidity": 79,
-        "wind": 7.4
+        "feels_like": 1.5,
+        "humidity": 81,
+        "wind": 5.5
       },
       "forecast": [
-        {
-          "date": "2026-12-14",
-          "code": 51,
-          "tmin": 4.8,
-          "tmax": 7.2
-        },
         {
           "date": "2026-12-15",
           "code": 51,
@@ -65,45 +59,51 @@
         },
         {
           "date": "2026-12-22",
-          "code": 3,
-          "tmin": 1.0,
-          "tmax": 8.6
+          "code": 51,
+          "tmin": 2.0,
+          "tmax": 7.7
         },
         {
           "date": "2026-12-23",
-          "code": 2,
-          "tmin": 1.2,
-          "tmax": 11.1
+          "code": 3,
+          "tmin": 1.5,
+          "tmax": 11.2
         },
         {
           "date": "2026-12-24",
           "code": 3,
-          "tmin": 3.9,
-          "tmax": 11.6
+          "tmin": 2.7,
+          "tmax": 12.5
         },
         {
           "date": "2026-12-25",
-          "code": 3,
-          "tmin": 2.3,
-          "tmax": 10.1
+          "code": 2,
+          "tmin": 2.8,
+          "tmax": 10.0
         },
         {
           "date": "2026-12-26",
-          "code": 1,
-          "tmin": -0.6,
-          "tmax": 9.8
+          "code": 2,
+          "tmin": -0.2,
+          "tmax": 9.2
         },
         {
           "date": "2026-12-27",
-          "code": 2,
-          "tmin": -0.9,
+          "code": 0,
+          "tmin": -1.2,
           "tmax": 10.2
         },
         {
           "date": "2026-12-28",
-          "code": 2,
+          "code": 3,
           "tmin": -0.3,
-          "tmax": 10.9
+          "tmax": 11.1
+        },
+        {
+          "date": "2026-12-29",
+          "code": 2,
+          "tmin": 1.2,
+          "tmax": 13.3
         }
       ]
     },
@@ -111,20 +111,14 @@
       "name": "彭州",
       "region": "四川省成都市彭州市",
       "current": {
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "code": 1,
-        "temp": 2.9,
-        "feels_like": 0.2,
+        "temp": 3.4,
+        "feels_like": -0.0,
         "humidity": 78,
-        "wind": 3.6
+        "wind": 8.7
       },
       "forecast": [
-        {
-          "date": "2026-12-14",
-          "code": 51,
-          "tmin": 3.6,
-          "tmax": 6.1
-        },
         {
           "date": "2026-12-15",
           "code": 51,
@@ -163,51 +157,57 @@
         },
         {
           "date": "2026-12-21",
-          "code": 2,
+          "code": 3,
           "tmin": -0.9,
           "tmax": 6.9
         },
         {
           "date": "2026-12-22",
-          "code": 2,
-          "tmin": -0.9,
-          "tmax": 7.4
+          "code": 3,
+          "tmin": 0.4,
+          "tmax": 6.8
         },
         {
           "date": "2026-12-23",
-          "code": 2,
-          "tmin": 1.2,
-          "tmax": 10.5
+          "code": 1,
+          "tmin": 0.4,
+          "tmax": 10.3
         },
         {
           "date": "2026-12-24",
           "code": 3,
-          "tmin": 3.3,
+          "tmin": 3.2,
           "tmax": 11.0
         },
         {
           "date": "2026-12-25",
-          "code": 3,
-          "tmin": 2.0,
+          "code": 1,
+          "tmin": 1.1,
           "tmax": 8.8
         },
         {
           "date": "2026-12-26",
           "code": 1,
-          "tmin": -0.7,
-          "tmax": 8.4
+          "tmin": -0.8,
+          "tmax": 8.0
         },
         {
           "date": "2026-12-27",
-          "code": 1,
+          "code": 0,
           "tmin": -2.0,
-          "tmax": 9.0
+          "tmax": 9.1
         },
         {
           "date": "2026-12-28",
           "code": 2,
-          "tmin": -1.0,
-          "tmax": 9.6
+          "tmin": -0.8,
+          "tmax": 9.9
+        },
+        {
+          "date": "2026-12-29",
+          "code": 3,
+          "tmin": 0.7,
+          "tmax": 12.0
         }
       ]
     },
@@ -215,20 +215,14 @@
       "name": "南充",
       "region": "四川省南充市",
       "current": {
-        "date": "2026-12-21",
-        "code": 3,
-        "temp": 5.2,
-        "feels_like": 1.8,
-        "humidity": 74,
-        "wind": 9.5
+        "date": "2026-12-22",
+        "code": 0,
+        "temp": 3.8,
+        "feels_like": 1.0,
+        "humidity": 81,
+        "wind": 5.5
       },
       "forecast": [
-        {
-          "date": "2026-12-14",
-          "code": 55,
-          "tmin": 6.1,
-          "tmax": 7.1
-        },
         {
           "date": "2026-12-15",
           "code": 53,
@@ -274,44 +268,50 @@
         {
           "date": "2026-12-22",
           "code": 3,
-          "tmin": 4.8,
-          "tmax": 10.0
+          "tmin": 3.7,
+          "tmax": 10.1
         },
         {
           "date": "2026-12-23",
-          "code": 3,
-          "tmin": 5.4,
-          "tmax": 11.4
+          "code": 2,
+          "tmin": 0.5,
+          "tmax": 12.2
         },
         {
           "date": "2026-12-24",
           "code": 51,
-          "tmin": 7.7,
-          "tmax": 11.4
+          "tmin": 3.9,
+          "tmax": 11.6
         },
         {
           "date": "2026-12-25",
           "code": 3,
-          "tmin": 4.0,
-          "tmax": 9.4
+          "tmin": 5.3,
+          "tmax": 10.0
         },
         {
           "date": "2026-12-26",
           "code": 2,
-          "tmin": -0.5,
+          "tmin": 0.0,
           "tmax": 11.3
         },
         {
           "date": "2026-12-27",
           "code": 0,
-          "tmin": -1.0,
-          "tmax": 11.8
+          "tmin": -0.9,
+          "tmax": 11.9
         },
         {
           "date": "2026-12-28",
-          "code": 3,
+          "code": 2,
           "tmin": 0.7,
-          "tmax": 13.3
+          "tmax": 13.1
+        },
+        {
+          "date": "2026-12-29",
+          "code": 2,
+          "tmin": 1.4,
+          "tmax": 15.1
         }
       ]
     },
@@ -319,20 +319,14 @@
       "name": "平遥",
       "region": "山西省晋中市平遥县",
       "current": {
-        "date": "2026-12-21",
-        "code": 0,
-        "temp": -3.2,
-        "feels_like": -7.1,
-        "humidity": 35,
-        "wind": 1.1
+        "date": "2026-12-22",
+        "code": 2,
+        "temp": -3.1,
+        "feels_like": -7.3,
+        "humidity": 41,
+        "wind": 4.3
       },
       "forecast": [
-        {
-          "date": "2026-12-14",
-          "code": 3,
-          "tmin": -4.0,
-          "tmax": -0.6
-        },
         {
           "date": "2026-12-15",
           "code": 71,
@@ -378,44 +372,50 @@
         {
           "date": "2026-12-22",
           "code": 3,
-          "tmin": -6.3,
-          "tmax": 6.5
+          "tmin": -8.3,
+          "tmax": 4.3
         },
         {
           "date": "2026-12-23",
           "code": 3,
-          "tmin": -5.7,
-          "tmax": 6.4
+          "tmin": -6.2,
+          "tmax": 5.3
         },
         {
           "date": "2026-12-24",
           "code": 3,
-          "tmin": -3.3,
-          "tmax": 6.3
+          "tmin": -3.8,
+          "tmax": 5.2
         },
         {
           "date": "2026-12-25",
           "code": 1,
-          "tmin": -8.6,
-          "tmax": -1.8
+          "tmin": -9.2,
+          "tmax": -2.4
         },
         {
           "date": "2026-12-26",
           "code": 0,
-          "tmin": -10.6,
+          "tmin": -10.9,
           "tmax": -3.7
         },
         {
           "date": "2026-12-27",
           "code": 0,
-          "tmin": -7.0,
-          "tmax": 3.8
+          "tmin": -8.0,
+          "tmax": 3.4
         },
         {
           "date": "2026-12-28",
+          "code": 1,
+          "tmin": -7.3,
+          "tmax": 5.5
+        },
+        {
+          "date": "2026-12-29",
           "code": 3,
-          "tmin": -6.2,
-          "tmax": 5.0
+          "tmin": -8.0,
+          "tmax": 6.7
         }
       ]
     },
@@ -423,20 +423,14 @@
       "name": "岳池",
       "region": "四川省广安市岳池县",
       "current": {
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "code": 2,
-        "temp": 4.6,
-        "feels_like": 1.3,
-        "humidity": 77,
-        "wind": 8.9
+        "temp": 6.3,
+        "feels_like": 3.7,
+        "humidity": 74,
+        "wind": 5.9
       },
       "forecast": [
-        {
-          "date": "2026-12-14",
-          "code": 53,
-          "tmin": 6.4,
-          "tmax": 7.6
-        },
         {
           "date": "2026-12-15",
           "code": 53,
@@ -482,44 +476,50 @@
         {
           "date": "2026-12-22",
           "code": 3,
-          "tmin": 4.5,
+          "tmin": 5.7,
           "tmax": 9.8
         },
         {
           "date": "2026-12-23",
           "code": 3,
-          "tmin": 6.5,
-          "tmax": 10.8
+          "tmin": 2.1,
+          "tmax": 11.4
         },
         {
           "date": "2026-12-24",
-          "code": 3,
-          "tmin": 8.3,
-          "tmax": 10.1
+          "code": 51,
+          "tmin": 7.4,
+          "tmax": 9.6
         },
         {
           "date": "2026-12-25",
           "code": 3,
-          "tmin": 6.2,
-          "tmax": 8.4
+          "tmin": 6.4,
+          "tmax": 9.1
         },
         {
           "date": "2026-12-26",
           "code": 3,
-          "tmin": 2.9,
-          "tmax": 10.5
+          "tmin": 1.3,
+          "tmax": 11.2
         },
         {
           "date": "2026-12-27",
-          "code": 0,
-          "tmin": 1.5,
-          "tmax": 11.3
+          "code": 45,
+          "tmin": 1.0,
+          "tmax": 11.1
         },
         {
           "date": "2026-12-28",
           "code": 3,
-          "tmin": 2.0,
-          "tmax": 13.5
+          "tmin": 1.8,
+          "tmax": 13.4
+        },
+        {
+          "date": "2026-12-29",
+          "code": 3,
+          "tmin": 3.7,
+          "tmax": 15.1
         }
       ]
     }
