@@ -225,13 +225,37 @@
     });
   });
 
+  /* ---------- 真实日期：以访问者浏览器本地时间为准，而非构建/上传时写入的数据日期 ---------- */
+  function pad2(n) { return n < 10 ? '0' + n : String(n); }
+  var realToday = (function () {
+    var d = new Date();
+    return d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate());
+  })();
+  /* 按真实日期重标 is-today，返回匹配项下标；找不到时清除旧标记并返回 -1 */
+  function markRealToday(cards, dateSel) {
+    var found = -1;
+    cards.forEach(function (c, i) {
+      var el = c.querySelector(dateSel);
+      var hit = !!el && el.textContent.trim() === realToday;
+      c.classList.toggle('is-today', hit);
+      if (hit && found < 0) found = i;
+    });
+    return found;
+  }
+
   cityPanels.forEach(function (panel) {
     var days = Array.prototype.slice.call(panel.querySelectorAll('.forecast-day[data-idx]'));
     if (!days.length) return;
     var winSize = 5;
     var maxOffset = Math.max(0, days.length - winSize);
-    var todayIdx = days.findIndex(function (d) { return d.classList.contains('is-today'); });
-    /* 默认让「当日」（is-today）落在 5 天窗口中间，与日历一致 */
+    /* 先记下构建时写入的日期，再按访问者真实日期重新标记当日 */
+    var builtIdx = days.findIndex(function (d) { return d.classList.contains('is-today'); });
+    var todayIdx = markRealToday(days, '.f-date');
+    if (todayIdx < 0 && builtIdx >= 0) {
+      days[builtIdx].classList.add('is-today');
+      todayIdx = builtIdx;
+    }
+    /* 默认让「当日」落在 5 天窗口中间，与日历一致 */
     var defaultOffset = todayIdx >= 0 ? Math.max(0, Math.min(maxOffset, todayIdx - 2))
                                       : Math.max(0, Math.min(maxOffset, 5));
     var offset = defaultOffset;
@@ -262,6 +286,8 @@
     });
     var weatherTodayBtn = panel.querySelector('.weather-today-btn');
     if (weatherTodayBtn) {
+      weatherTodayBtn.textContent = '回到 ' + realToday;
+      weatherTodayBtn.setAttribute('aria-label', '回到 ' + realToday);
       weatherTodayBtn.addEventListener('click', function () {
         offset = defaultOffset;
         renderForecast();
@@ -275,7 +301,12 @@
   if (calDays.length) {
     var calWin = 5;
     var calMax = Math.max(0, calDays.length - calWin);
-    var todayIdx = calDays.findIndex(function (d) { return d.classList.contains('is-today'); });
+    var builtIdx = calDays.findIndex(function (d) { return d.classList.contains('is-today'); });
+    var todayIdx = markRealToday(calDays, '.cal-date');
+    if (todayIdx < 0 && builtIdx >= 0) {
+      calDays[builtIdx].classList.add('is-today');
+      todayIdx = builtIdx;
+    }
     if (todayIdx < 0) todayIdx = Math.floor(calDays.length / 2);
     var calOffset = Math.max(0, Math.min(calMax, todayIdx - 2));
     var calRange = document.querySelector('.calendar-range');
@@ -306,6 +337,8 @@
     renderCalendar();
     var todayBtn = document.querySelector('.calendar-today-btn');
     if (todayBtn) {
+      todayBtn.textContent = '回到 ' + realToday;
+      todayBtn.setAttribute('aria-label', '回到 ' + realToday);
       todayBtn.addEventListener('click', function () {
         calOffset = Math.max(0, Math.min(calMax, todayIdx - 2));
         renderCalendar();
