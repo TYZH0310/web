@@ -316,9 +316,25 @@ a:hover { text-decoration: underline; }
 }
 .site-footer p { margin: 3px 0; font-size: 12.5px; color: var(--muted); }
 
-/* 响应式 */
+/* 响应式：宽屏保持右侧悬浮 462px 卡片；缩窄/缩放后改为文档流双栏，避免压住新闻 */
+@media (max-width: 1699px) {
+  .wrap { width: min(1400px, calc(100% - 40px)); }
+  .layout { gap: 24px; }
+  .content-col { flex: 1 1 auto; max-width: 840px; }
+  .side-col {
+    position: static;
+    flex: 0 0 462px;
+    width: 462px;
+    margin-top: 295px; /* 与筛选栏顶部齐平 */
+    margin-left: auto;
+  }
+}
+@media (max-width: 1120px) {
+  .layout { flex-direction: column; gap: 0; }
+  .content-col { max-width: none; width: 100%; }
+  .side-col { flex: 0 0 auto; width: 100%; margin: 24px 0 0; }
+}
 @media (max-width: 960px) {
-  .layout { flex-direction: column; }
   .side-col { position: static; width: 100%; }
 }
 @media (max-width: 600px) {
