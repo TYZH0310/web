@@ -454,7 +454,28 @@
   var stockBtns = Array.prototype.slice.call(panel.querySelectorAll('.stock-btn[data-code]'));
   var quoteEls = Array.prototype.slice.call(panel.querySelectorAll('.stock-quote[data-code]'));
   var rangeBtns = Array.prototype.slice.call(panel.querySelectorAll('.stock-range[data-range]'));
+  var pickerViewport = panel.querySelector('.stock-picker-viewport');
+  var pickerPrev = panel.querySelector('.stock-picker-prev');
+  var pickerNext = panel.querySelector('.stock-picker-next');
   if (!svg || !stockBtns.length) return;
+
+  function updatePickerArrows() {
+    if (!pickerViewport) return;
+    var max = pickerViewport.scrollWidth - pickerViewport.clientWidth;
+    if (pickerPrev) pickerPrev.disabled = pickerViewport.scrollLeft <= 1;
+    if (pickerNext) pickerNext.disabled = pickerViewport.scrollLeft >= max - 1;
+  }
+  function pickerScroll(dir) {
+    if (!pickerViewport) return;
+    var first = stockBtns[0];
+    var step = first ? first.getBoundingClientRect().width + 6 : 120;
+    pickerViewport.scrollBy({ left: dir * step, behavior: 'smooth' });
+  }
+  if (pickerPrev) pickerPrev.addEventListener('click', function () { pickerScroll(-1); });
+  if (pickerNext) pickerNext.addEventListener('click', function () { pickerScroll(1); });
+  if (pickerViewport) pickerViewport.addEventListener('scroll', updatePickerArrows, { passive: true });
+  window.addEventListener('resize', updatePickerArrows);
+  updatePickerArrows();
 
   var W = 432, H = 170, ML = 46, MR = 8, MT = 10, MB = 22;
   var NS = 'http://www.w3.org/2000/svg';
@@ -612,6 +633,7 @@
         b.setAttribute('aria-pressed', on ? 'true' : 'false');
       });
       quoteEls.forEach(function (q) { q.hidden = q.getAttribute('data-code') !== state.code; });
+      if (btn.scrollIntoView) btn.scrollIntoView({ block: 'nearest', inline: 'nearest' });
       render();
     });
   });
@@ -637,6 +659,7 @@
     .then(function (data) {
       state.stocks = data.stocks || [];
       render();
+      updatePickerArrows();
     })
     .catch(function () {
       if (rangeNote) rangeNote.textContent = '走势数据加载失败';

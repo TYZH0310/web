@@ -164,11 +164,24 @@ a:hover { text-decoration: underline; }
 .stock-head strong { font-size: 14px; }
 .stock-head span { font-size: 11px; color: var(--muted); }
 .stock-picker {
-  display: flex; flex-wrap: wrap; gap: 6px;
+  display: flex; align-items: center; gap: 6px;
   padding: 8px 0; border-bottom: 1px solid var(--border);
 }
+.stock-picker-arrow {
+  appearance: none; -webkit-appearance: none;
+  flex: 0 0 auto; width: 22px; height: 22px; padding: 0;
+  display: flex; align-items: center; justify-content: center;
+  border: 1px solid var(--border); background: #fff; color: #374151;
+  border-radius: 50%; font-size: 14px; line-height: 1; font-family: inherit; cursor: pointer;
+}
+.stock-picker-arrow:hover { border-color: var(--primary); color: var(--primary); }
+.stock-picker-arrow:disabled { opacity: .35; cursor: default; }
+.stock-picker-arrow:disabled:hover { border-color: var(--border); color: #374151; }
+.stock-picker-viewport { flex: 1 1 auto; min-width: 0; overflow: hidden; }
+.stock-picker-track { display: flex; flex-wrap: nowrap; gap: 6px; }
 .stock-btn {
   appearance: none; -webkit-appearance: none;
+  flex: 0 0 auto; white-space: nowrap;
   border: 1px solid var(--border); background: #fff; color: #374151;
   border-radius: 999px; padding: 3px 10px; font-size: 12px;
   font-family: inherit; cursor: pointer;
